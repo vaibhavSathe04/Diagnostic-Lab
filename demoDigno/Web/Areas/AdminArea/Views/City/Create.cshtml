@@ -1,0 +1,77 @@
+﻿@model City
+<div class="col-lg-6">
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">City New</h5>
+
+            <!-- Vertical Form -->
+            <form class="row g-3" asp-action="Create" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                <div class="col-12">
+                    <label class="form-label">Country Name</label>
+                    <select class="form-control" id="country" asp-items="@ViewBag.countrys">
+                        <option>Select</option>
+                    </select>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label">State Name</label>
+                    <select id="StateId" class="form-control" asp-for="StateID" asp-items="@ViewBag.states">
+                        <option>Select</option>
+                    </select>
+                    <span asp-validation-for="StateID" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label class="form-label">City</label>
+                    <input class="form-control" asp-for="CityName" />
+                    <span asp-validation-for="CityName" class="text-danger"></span>
+                </div>
+
+               
+
+                <!-- Buttons with icons -->
+                <div class="col-12 d-flex justify-content-center gap-2 mt-3">
+                    <button type="submit" class="btn btn-primary">
+                        <i class="fa fa-save me-1"></i> Save
+                    </button>
+                    <button type="reset" class="btn btn-secondary">
+                        <i class="fa fa-rotate-left me-1"></i> Reset
+                    </button>
+                    <a asp-action="Index" class="btn btn-info">
+                        <i class="fa fa-arrow-left me-1"></i> Back
+                    </a>
+                </div>
+            </form><!-- Vertical Form -->
+
+        </div>
+    </div>
+
+</div>
+
+<script>
+    $(function () {
+        $("#country").change(function () {
+            $.ajax({
+                url: "/AdminArea/City/GetStates/?CountryID=" + $(this).val(),
+                type: "GET",
+                success: function (result) {
+                    // alert(JSON.stringify(result))
+                    $("#StateId").empty();
+                    $("#StateId").append('<option>Select</option>');
+                    $.each(result, function (ind, item) {
+                        // alert(ind);
+                        // alert(JSON.stringify(item));
+                        var opt = "<option value='" + item.stateID + "'>" + item.stateName + "</option>";
+                        $("#StateId").append(opt);
+                    });
+                },
+                error: function (err) {
+                    alert("Error: " + JSON.stringify(err));
+                }
+            });
+        });
+    });
+</script>

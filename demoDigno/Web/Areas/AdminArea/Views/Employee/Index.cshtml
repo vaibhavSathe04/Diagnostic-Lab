@@ -1,0 +1,52 @@
+﻿@model IEnumerable<Employee>
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">Employee List</h5>
+        <!-- Bordered Table -->
+        <a asp-action="Create" class="btn btn-success"> Create </a>
+        <hr />
+        
+        <table class="table table-bordered">
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">FirstName</th>
+                    <th scope="col">LastName</th>
+                    <th scope="col">EmailID</th>
+                    <th scope="col">Address</th>
+                    <th scope="col">MobileNo</th>
+                    <th scope="col">Password</th>
+                    <th scope="col">DiagnosticCenter</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{
+                    int srno = 1;
+                }
+                @foreach (var temp in Model)
+                {
+                    <tr>
+                        <th scope="row">@srno</th>
+                        <td>@temp.FirstName</td>
+                        <td>@temp.LastName</td>
+                        <td>@temp.EmailID</td>
+                        <td>@temp.Address</td>
+                        <td>@temp.MobileNo</td>
+                        <td>@temp.Password</td>
+                        <td>@temp.DiagnosticCenter.CenterName</td>
+                        <td>
+                            <a asp-action="Edit" asp-route-id="@temp.EmployeeID" class="btn btn-warning"><i class="fa fa-edit"></i> Edit </a>
+                            <a asp-action="Delete" asp-route-id="@temp.EmployeeID" class="btn btn-danger"> <i class="fa fa-trash"></i>Delete </a>
+                        </td>
+                    </tr>
+                    srno++;
+                }
+            </tbody>
+        </table>
+        <!-- End Bordered Table -->
+
+
+
+    </div>
+</div>

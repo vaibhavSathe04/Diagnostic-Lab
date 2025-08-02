@@ -1,0 +1,477 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\views\\shared\\_adminlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\controllers\\managediagnosticcentercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\controllers\\managediagnosticcentercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\views\\shared\\_frontendlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\views\\shared\\_frontendlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\staffarea\\controllers\\testrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\staffarea\\controllers\\testrequestcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\staffarea\\views\\testreport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\staffarea\\views\\testreport\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\staffarea\\controllers\\testreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\staffarea\\controllers\\testreportcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\views\\reports\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\views\\reports\\centrcoll.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\views\\reports\\centrcoll.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\views\\shared\\components\\centerinfovc\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\views\\shared\\components\\centerinfovc\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\viewcomponents\\centerinfovc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\viewcomponents\\centerinfovc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\infra\\dtos\\centerinfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|solutionrelative:infra\\dtos\\centerinfoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\infra\\dtos\\centercollectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|solutionrelative:infra\\dtos\\centercollectiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\core\\diagnosticcompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|solutionrelative:core\\diagnosticcompany.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\core\\diagnosticcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|solutionrelative:core\\diagnosticcenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\viewcomponents\\testreportvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\viewcomponents\\testreportvc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\controllers\\citycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\views\\city\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\views\\city\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\views\\city\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\core\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|solutionrelative:core\\city.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\core\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|solutionrelative:core\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\core\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|solutionrelative:core\\country.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\infra\\repositories\\staterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|solutionrelative:infra\\repositories\\staterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\infra\\repositories\\istaterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79CBF33D-E32F-481F-89A9-8AF38FF699C5}|Infra\\Infra.csproj|solutionrelative:infra\\repositories\\istaterepo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\controllers\\statecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\controllers\\statecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\core\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{04C97D6B-22F6-4ACC-BBB6-56C81D23699B}|Core\\Core.csproj|solutionrelative:core\\doctor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|d:\\final_projectbakup_diagnosticcenter_\\fianl_completeproject_diagnosticcenter_\\demodigno\\web\\areas\\adminarea\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B12F65A7-9BE4-428F-8781-DF84D0D43127}|Web\\Web.csproj|solutionrelative:web\\areas\\adminarea\\controllers\\countrycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Views\\Shared\\Components\\CenterInfoVC\\Default.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\Shared\\Components\\CenterInfoVC\\Default.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Views\\Shared\\Components\\CenterInfoVC\\Default.cshtml",
+              "RelativeToolTip": "Web\\Views\\Shared\\Components\\CenterInfoVC\\Default.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAADwv0UAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T10:24:04.806Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "centrColl.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\Reports\\centrColl.cshtml",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Views\\Reports\\centrColl.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\Reports\\centrColl.cshtml",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Views\\Reports\\centrColl.cshtml",
+              "ViewState": "AgIAACcAAAAAAAAAAAAAACoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T10:24:51.68Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAkwBIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:20:15.384Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CenterInfoVC.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\ViewComponents\\CenterInfoVC.cs",
+              "RelativeDocumentMoniker": "Web\\ViewComponents\\CenterInfoVC.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\ViewComponents\\CenterInfoVC.cs",
+              "RelativeToolTip": "Web\\ViewComponents\\CenterInfoVC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:21:24.027Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManageDiagnosticCenterController.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Controllers\\ManageDiagnosticCenterController.cs",
+              "RelativeDocumentMoniker": "Web\\Controllers\\ManageDiagnosticCenterController.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Controllers\\ManageDiagnosticCenterController.cs",
+              "RelativeToolTip": "Web\\Controllers\\ManageDiagnosticCenterController.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwDoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T07:39:23.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_AdminLayout.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Views\\Shared\\_AdminLayout.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\Shared\\_AdminLayout.cshtml",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Views\\Shared\\_AdminLayout.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAJUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T08:48:47.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_FrontendLayout.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Views\\Shared\\_FrontendLayout.cshtml",
+              "RelativeDocumentMoniker": "Web\\Views\\Shared\\_FrontendLayout.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Views\\Shared\\_FrontendLayout.cshtml",
+              "RelativeToolTip": "Web\\Views\\Shared\\_FrontendLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-28T07:38:53.205Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Program.cs",
+              "RelativeDocumentMoniker": "Web\\Program.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Program.cs",
+              "RelativeToolTip": "Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-28T07:38:37.357Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TestRequestController.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\StaffArea\\Controllers\\TestRequestController.cs",
+              "RelativeDocumentMoniker": "Web\\Areas\\StaffArea\\Controllers\\TestRequestController.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\StaffArea\\Controllers\\TestRequestController.cs",
+              "RelativeToolTip": "Web\\Areas\\StaffArea\\Controllers\\TestRequestController.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAAwA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-25T09:17:36.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\StaffArea\\Views\\TestReport\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web\\Areas\\StaffArea\\Views\\TestReport\\Index.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\StaffArea\\Views\\TestReport\\Index.cshtml",
+              "RelativeToolTip": "Web\\Areas\\StaffArea\\Views\\TestReport\\Index.cshtml",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T10:51:37.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "TestReportController.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\StaffArea\\Controllers\\TestReportController.cs",
+              "RelativeDocumentMoniker": "Web\\Areas\\StaffArea\\Controllers\\TestReportController.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\StaffArea\\Controllers\\TestReportController.cs",
+              "RelativeToolTip": "Web\\Areas\\StaffArea\\Controllers\\TestReportController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:51:31.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\Reports\\Index.cshtml",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Views\\Reports\\Index.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\Reports\\Index.cshtml",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Views\\Reports\\Index.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAowCsAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T10:47:48.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "CenterInfoViewModel.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Dtos\\CenterInfoViewModel.cs",
+              "RelativeDocumentMoniker": "Infra\\Dtos\\CenterInfoViewModel.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Dtos\\CenterInfoViewModel.cs",
+              "RelativeToolTip": "Infra\\Dtos\\CenterInfoViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:39:13.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CenterCollectionDto.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Dtos\\CenterCollectionDto.cs",
+              "RelativeDocumentMoniker": "Infra\\Dtos\\CenterCollectionDto.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Dtos\\CenterCollectionDto.cs",
+              "RelativeToolTip": "Infra\\Dtos\\CenterCollectionDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:38:49.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DiagnosticCenter.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\DiagnosticCenter.cs",
+              "RelativeDocumentMoniker": "Core\\DiagnosticCenter.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\DiagnosticCenter.cs",
+              "RelativeToolTip": "Core\\DiagnosticCenter.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:29:16.442Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "DiagnosticCompany.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\DiagnosticCompany.cs",
+              "RelativeDocumentMoniker": "Core\\DiagnosticCompany.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\DiagnosticCompany.cs",
+              "RelativeToolTip": "Core\\DiagnosticCompany.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:29:35.53Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "TestReportVC.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\ViewComponents\\TestReportVC.cs",
+              "RelativeDocumentMoniker": "Web\\ViewComponents\\TestReportVC.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\ViewComponents\\TestReportVC.cs",
+              "RelativeToolTip": "Web\\ViewComponents\\TestReportVC.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwA8AAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T10:20:41.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\City\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Views\\City\\Edit.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\City\\Edit.cshtml",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Views\\City\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACAAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T09:46:18.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "City.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\City.cs",
+              "RelativeDocumentMoniker": "Core\\City.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\City.cs",
+              "RelativeToolTip": "Core\\City.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T08:58:07.594Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "State.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\State.cs",
+              "RelativeDocumentMoniker": "Core\\State.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\State.cs",
+              "RelativeToolTip": "Core\\State.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T08:55:52.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Country.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\Country.cs",
+              "RelativeDocumentMoniker": "Core\\Country.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\Country.cs",
+              "RelativeToolTip": "Core\\Country.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T08:55:38.362Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CityController.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\CityController.cs",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Controllers\\CityController.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\CityController.cs",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Controllers\\CityController.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAawHYAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T04:46:10.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "StateRepo.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Repositories\\StateRepo.cs",
+              "RelativeDocumentMoniker": "Infra\\Repositories\\StateRepo.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Repositories\\StateRepo.cs",
+              "RelativeToolTip": "Infra\\Repositories\\StateRepo.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T06:55:46.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "StateController.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\StateController.cs",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Controllers\\StateController.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\StateController.cs",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Controllers\\StateController.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABcAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T04:50:01.457Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\City\\Create.cshtml",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Views\\City\\Create.cshtml",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Views\\City\\Create.cshtml",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Views\\City\\Create.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAB4AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-06-24T04:46:30.281Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IStateRepo.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Repositories\\IStateRepo.cs",
+              "RelativeDocumentMoniker": "Infra\\Repositories\\IStateRepo.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Infra\\Repositories\\IStateRepo.cs",
+              "RelativeToolTip": "Infra\\Repositories\\IStateRepo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T06:54:20.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Doctor.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\Doctor.cs",
+              "RelativeDocumentMoniker": "Core\\Doctor.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Core\\Doctor.cs",
+              "RelativeToolTip": "Core\\Doctor.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAA1wB8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T06:36:32.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CountryController.cs",
+              "DocumentMoniker": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\CountryController.cs",
+              "RelativeDocumentMoniker": "Web\\Areas\\AdminArea\\Controllers\\CountryController.cs",
+              "ToolTip": "D:\\Final_ProjectBakup_DiagnosticCenter_\\Fianl_CompleteProject_DiagnosticCenter_\\demoDigno\\Web\\Areas\\AdminArea\\Controllers\\CountryController.cs",
+              "RelativeToolTip": "Web\\Areas\\AdminArea\\Controllers\\CountryController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-24T04:49:51.365Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

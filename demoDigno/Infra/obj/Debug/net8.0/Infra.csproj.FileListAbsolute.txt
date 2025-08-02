@@ -1,0 +1,187 @@
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\_Final Project_\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\_Final Project_\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\_Final Project_\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.dll
+D:\_Final Project_\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.pdb
+D:\_Final Project_\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.dll
+D:\_Final Project_\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.pdb
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.dll
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.pdb
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\_Final Project_\DiagnoLab.Com\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.pdb
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.pdb
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.pdb
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\_Final Project_ - Copy\DiagnoLab.Com\Infra\obj\Debug\net8.0\ref\Infra.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.deps.json
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.pdb
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.pdb
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\refint\Infra.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.pdb
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\ref\Infra.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.deps.json
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.pdb
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.pdb
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\refint\Infra.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.pdb
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Infra.pdb
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\bin\Debug\net8.0\Core.pdb
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.pdb
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\Final_Project_BackUp_\NewProject\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\Final_Project_BackUp_\NewProject\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\Final_Project_BackUp_\NewProject\Infra\bin\Debug\net8.0\Infra.dll
+D:\Final_Project_BackUp_\NewProject\Infra\bin\Debug\net8.0\Infra.pdb
+D:\Final_Project_BackUp_\NewProject\Infra\bin\Debug\net8.0\Core.dll
+D:\Final_Project_BackUp_\NewProject\Infra\bin\Debug\net8.0\Core.pdb
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.dll
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.pdb
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\Final_Project_BackUp_\NewProject\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\VaibhavDinkarSathe\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\VaibhavDinkarSathe\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\VaibhavDinkarSathe\Infra\bin\Debug\net8.0\Infra.dll
+D:\VaibhavDinkarSathe\Infra\bin\Debug\net8.0\Infra.pdb
+D:\VaibhavDinkarSathe\Infra\bin\Debug\net8.0\Core.dll
+D:\VaibhavDinkarSathe\Infra\bin\Debug\net8.0\Core.pdb
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.dll
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.pdb
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\VaibhavDinkarSathe\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\_Final-DiagnoLabProject_\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\_Final-DiagnoLabProject_\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\_Final-DiagnoLabProject_\Infra\bin\Debug\net8.0\Infra.dll
+D:\_Final-DiagnoLabProject_\Infra\bin\Debug\net8.0\Infra.pdb
+D:\_Final-DiagnoLabProject_\Infra\bin\Debug\net8.0\Core.dll
+D:\_Final-DiagnoLabProject_\Infra\bin\Debug\net8.0\Core.pdb
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.dll
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.pdb
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\_Final-DiagnoLabProject_\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\_Final Project_\DiagnosticLab\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\_Final Project_\DiagnosticLab\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\_Final Project_\DiagnosticLab\Infra\bin\Debug\net8.0\Infra.dll
+D:\_Final Project_\DiagnosticLab\Infra\bin\Debug\net8.0\Infra.pdb
+D:\_Final Project_\DiagnosticLab\Infra\bin\Debug\net8.0\Core.dll
+D:\_Final Project_\DiagnosticLab\Infra\bin\Debug\net8.0\Core.pdb
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.dll
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.pdb
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\_Final Project_\DiagnosticLab\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\Demo\demoDigno\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\Demo\demoDigno\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\Demo\demoDigno\Infra\bin\Debug\net8.0\Infra.dll
+D:\Demo\demoDigno\Infra\bin\Debug\net8.0\Infra.pdb
+D:\Demo\demoDigno\Infra\bin\Debug\net8.0\Core.dll
+D:\Demo\demoDigno\Infra\bin\Debug\net8.0\Core.pdb
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.dll
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.pdb
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\Demo\demoDigno\Infra\obj\Debug\net8.0\ref\Infra.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\bin\Debug\net8.0\Infra.deps.json
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\bin\Debug\net8.0\Infra.runtimeconfig.json
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\bin\Debug\net8.0\Infra.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\bin\Debug\net8.0\Infra.pdb
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\bin\Debug\net8.0\Core.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\bin\Debug\net8.0\Core.pdb
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.csproj.AssemblyReference.cache
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.GeneratedMSBuildEditorConfig.editorconfig
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.AssemblyInfoInputs.cache
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.AssemblyInfo.cs
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.csproj.CoreCompileInputs.cache
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.csproj.Up2Date
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\refint\Infra.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.pdb
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\Infra.genruntimeconfig.cache
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Infra\obj\Debug\net8.0\ref\Infra.dll

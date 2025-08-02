@@ -1,0 +1,83 @@
+﻿@model Doctor
+
+
+<div class="container mt-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="card shadow-lg border-0 rounded-4">
+                <div class="card-header bg-primary text-white rounded-top-4">
+                    <h4 class="mb-0"><i class="fas fa-user-md me-2"></i> Create New Doctor</h4>
+                </div>
+                <div class="card-body bg-light">
+                    <form asp-action="Create" method="post" class="row g-4">
+                        <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                        <div class="col-md-6">
+                            <label asp-for="FirstName" class="form-label fw-bold">First Name</label>
+                            <input asp-for="FirstName" class="form-control" />
+                            <span asp-validation-for="FirstName" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="LastName" class="form-label fw-bold">Last Name</label>
+                            <input asp-for="LastName" class="form-control" />
+                            <span asp-validation-for="LastName" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="MobileNo" class="form-label fw-bold">Mobile No</label>
+                            <input asp-for="MobileNo" class="form-control" />
+                            <span asp-validation-for="MobileNo" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6 pt-4">
+                            <div class="form-check">
+                                <input asp-for="IsWhatsApp" class="form-check-input" type="checkbox" />
+                                <label asp-for="IsWhatsApp" class="form-check-label">Is WhatsApp Available?</label>
+                            </div>
+                            <span asp-validation-for="IsWhatsApp" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="EmailID" class="form-label fw-bold">Email ID</label>
+                            <input asp-for="EmailID" class="form-control" />
+                            <span asp-validation-for="EmailID" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Address" class="form-label fw-bold">Address</label>
+                            <input asp-for="Address" class="form-control" />
+                            <span asp-validation-for="Address" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="Comission" class="form-label fw-bold">Commission</label>
+                            <input asp-for="Comission" class="form-control" />
+                            <span asp-validation-for="Comission" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-md-6">
+                            <label asp-for="DiagnoCenterID" class="form-label fw-bold">Diagnostic Center</label>
+                            <select asp-for="DiagnoCenterID" class="form-select" asp-items="@ViewBag.diagnocenter">
+                                <option value="">-- Select Center --</option>
+                            </select>
+                            <span asp-validation-for="DiagnoCenterID" class="text-danger small"></span>
+                        </div>
+
+                        <div class="col-12 text-center">
+                            <button type="submit" class="btn btn-success rounded-pill px-4">
+                                <i class="fa fa-save me-1"></i> Save
+                            </button>
+                            <button type="reset" class="btn btn-secondary rounded-pill px-4">
+                                <i class="fa fa-rotate-left me-1"></i> Reset
+                            </button>
+                            <a asp-action="Index" class="btn btn-info rounded-pill px-4 text-white">
+                                <i class="fa fa-arrow-left me-1"></i> Back
+                            </a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,49 @@
+﻿@model AdminProfileDto
+
+<!-- Light gray background -->
+<div class="container-fluid py-5" style="background-color: #f8f9fa;">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <!-- Form Card Design -->
+            <div class="card shadow rounded">
+                <div class="card-header bg-primary text-white text-center">
+                    <h4 class="mb-0">Edit Profile</h4>
+                </div>
+                <div class="card-body">
+                    <form asp-action="EditProfile" asp-controller="AdminHome" method="post">
+                        <!-- Hidden Fields -->
+                        <input type="hidden" asp-for="FirstName" />
+                        <input type="hidden" asp-for="LastName" />
+
+                        <!-- Address -->
+                        <div class="form-group row">
+                            <label class="col-lg-4 col-form-label" for="val-Address">
+                                Address <span class="text-danger">*</span>
+                            </label>
+                            <div class="col-lg-8">
+                                <textarea class="form-control" asp-for="Address" rows="4" placeholder="Enter address"></textarea>
+                            </div>
+                        </div>
+
+                        <!-- Mobile Number -->
+                        <div class="form-group row">
+                            <label class="col-lg-4 col-form-label" for="val-MobileNo">
+                                Mobile Number <span class="text-danger">*</span>
+                            </label>
+                            <div class="col-lg-8">
+                                <input asp-for="AdminMobile" class="form-control" placeholder="Enter mobile number" />
+                            </div>
+                        </div>
+
+                        <!-- Submit Button -->
+                        <div class="form-group row">
+                            <div class="col-lg-8 offset-lg-4">
+                                <button type="submit" class="btn btn-success px-4">Update Profile</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

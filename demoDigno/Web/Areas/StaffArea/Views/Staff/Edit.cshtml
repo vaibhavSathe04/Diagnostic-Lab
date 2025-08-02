@@ -1,0 +1,79 @@
+﻿@model Staff
+
+<div class="col-lg-6">
+    <div class="card shadow rounded-3">
+        <div class="card-body">
+            <h5 class="card-title mb-3">Edit Staff</h5>
+
+            <form class="row g-3" asp-action="Edit" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                <input type="hidden" asp-for="StaffID" />
+
+                <div class="col-12">
+                    <label asp-for="FirstName" class="form-label">First Name</label>
+                    <input asp-for="FirstName" class="form-control" />
+                    <span asp-validation-for="FirstName" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="LastName" class="form-label">Last Name</label>
+                    <input asp-for="LastName" class="form-control" />
+                    <span asp-validation-for="LastName" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="EmailID" class="form-label">Email ID</label>
+                    <input asp-for="EmailID" class="form-control" />
+                    <span asp-validation-for="EmailID" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="Address" class="form-label">Address</label>
+                    <input asp-for="Address" class="form-control" />
+                    <span asp-validation-for="Address" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="Role" class="form-label">Role</label>
+                    <select asp-for="Role" asp-items="@Html.GetEnumSelectList<Core.Enums.RoleEnum>()" class="form-control">
+                        <option value="">Select Role</option>
+                    </select>
+                    <span asp-validation-for="Role" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="MobileNo" class="form-label">Mobile No</label>
+                    <input asp-for="MobileNo" class="form-control" />
+                    <span asp-validation-for="MobileNo" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="DiagnoCenterID" class="form-label">Diagnostic Center</label>
+                    <select asp-for="DiagnoCenterID" asp-items="@ViewBag.diagnocenter" class="form-control">
+                        <option value="">Select Diagnostic Center</option>
+                    </select>
+                    <span asp-validation-for="DiagnoCenterID" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="Password" class="form-label">Password</label>
+                    <input asp-for="Password" class="form-control" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+
+                <div class="col-12 text-center mt-3">
+                    <button type="submit" class="btn btn-primary me-2">
+                        <i class="fa fa-edit me-1"></i> Update
+                    </button>
+                    <button type="reset" class="btn btn-secondary me-2">
+                        <i class="fa fa-rotate-left me-1"></i> Reset
+                    </button>
+                    <a asp-action="Index" class="btn btn-info">
+                        <i class="fa fa-arrow-left me-1"></i> Back
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,135 @@
+﻿@model List<CenterCollectionDto>
+@{
+    ViewData["Title"] = "Center-wise Collection Report";
+    int sr = 1;
+}
+
+
+<style>
+    .report-section {
+        background: #f4f9ff;
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        margin-bottom: 30px;
+    }
+
+    .report-title {
+        font-size: 1.8rem;
+        font-weight: bold;
+        color: #007BFF;
+        margin-bottom: 20px;
+        border-bottom: 2px solid #007BFF;
+        padding-bottom: 8px;
+    }
+
+    .form-label {
+        font-weight: 600;
+        color: #333;
+    }
+
+    .table thead {
+        background-color: #007bff;
+        color: white;
+    }
+
+    .table tfoot {
+        background-color: #f0f0f0;
+        font-weight: bold;
+    }
+
+    .print-button {
+        margin-top: 20px;
+    }
+
+    @@media print {
+        .no-print
+
+    {
+        display: none;
+    }
+
+    body {
+        background: white !important;
+    }
+
+    table {
+        border: 1px solid black !important;
+    }
+
+    }
+</style>
+
+<div class="report-section">
+    <div class="report-title"><i class="fas fa-file-invoice-dollar"></i> Center-wise Collection Report</div>
+
+    <form method="post" asp-action="centrColl" class="no-print">
+        <div class="row mb-3">
+            <div class="col-md-3">
+                <label class="form-label">Select Diagnostic Center</label>
+                <select class="form-control" name="DiagnoCenterID" asp-items="ViewBag.CenterList">
+                    <option value="">--Select Center--</option>
+                </select>
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">From Date</label>
+                <input type="date" name="FromDate" class="form-control" required />
+            </div>
+            <div class="col-md-3">
+                <label class="form-label">To Date</label>
+                <input type="date" name="ToDate" class="form-control" required />
+            </div>
+            <div class="col-md-3 d-flex align-items-end">
+                <button type="submit" class="btn btn-primary w-100"><i class="fas fa-filter"></i> Generate</button>
+            </div>
+        </div>
+    </form>
+
+    @if (Model != null && Model.Count > 0)
+    {
+        if (ViewBag.SelectedCenterID != null)
+        {
+            <div class="mb-4">
+                @await Component.InvokeAsync("CenterInfoVC", new { centerId = (long)ViewBag.SelectedCenterID })
+            </div>
+        }
+
+        <table class="table table-bordered mt-4">
+            <thead>
+                <tr>
+                    <th>Sr No</th>
+                    <th>Patient Name</th>
+                    <th>Payment Date</th>
+                    <th>Amount (₹)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@(sr++)</td>
+                        <td>@item.PatientName</td>
+                        <td>@item.PaymentDate.ToString("dd-MM-yyyy")</td>
+                        <td>@item.Amount.ToString("0.00")</td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="3">Total Amount</td>
+                    <td>@ViewBag.Total.ToString("0.00")</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="text-end print-button no-print">
+            <button class="btn btn-success" onclick="window.print()"><i class="fas fa-print"></i> Print</button>
+        </div>
+    }
+    else if (Model != null && Model.Count == 0)
+    {
+        <div class="alert alert-warning mt-4">
+            <i class="fas fa-exclamation-circle"></i> No data found for the selected date range and center.
+        </div>
+    }
+</div>

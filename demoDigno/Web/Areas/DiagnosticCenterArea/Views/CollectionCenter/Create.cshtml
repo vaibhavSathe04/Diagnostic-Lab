@@ -1,0 +1,51 @@
+﻿@model CollectionCenter
+
+
+
+<div class="container mt-4">
+    <div class="col-lg-8 mx-auto">
+        <div class="card shadow-lg border-0 rounded-4">
+            <div class="card-header bg-success text-white rounded-top-4">
+                <h4 class="mb-0"><i class="fas fa-plus-circle me-2"></i> Create Collection Center</h4>
+            </div>
+
+            <div class="card-body bg-light">
+                <form class="row g-3" asp-action="Create" method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="col-12">
+                        <label class="form-label">Collection Center Name</label>
+                        <input class="form-control" asp-for="CollectionCenterName" placeholder="Enter name..." />
+                        <span asp-validation-for="CollectionCenterName" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label">Commission (%)</label>
+                        <input class="form-control" asp-for="Comission" placeholder="Enter commission..." />
+                        <span asp-validation-for="Comission" class="text-danger"></span>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label">Diagnostic Center</label>
+                        <select class="form-select" asp-for="DiagnoCenterID" asp-items="@ViewBag.diagnocenter">
+                            <option value="">-- Select Diagnostic Center --</option>
+                        </select>
+                        <span asp-validation-for="DiagnoCenterID" class="text-danger"></span>
+                    </div>
+
+                    <div class="text-center mt-3">
+                        <button type="submit" class="btn btn-primary me-2">
+                            <i class="fas fa-save me-1"></i> Save
+                        </button>
+                        <button type="reset" class="btn btn-secondary me-2">
+                            <i class="fas fa-rotate-left me-1"></i> Reset
+                        </button>
+                        <a asp-action="Index" class="btn btn-info">
+                            <i class="fas fa-arrow-left me-1"></i> Back
+                        </a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

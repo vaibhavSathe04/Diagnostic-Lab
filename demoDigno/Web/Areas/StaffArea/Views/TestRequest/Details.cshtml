@@ -1,0 +1,94 @@
+﻿@model TestRequestDetailsDto
+
+
+<div class="container mt-5">
+    <h2 class="mb-4 text-primary">Test Request Details</h2>
+
+    <div class="card mb-4">
+        <div class="card-header bg-info text-white">Patient Information</div>
+        <div class="card-body">
+            <p><strong>Name:</strong> @Model.Patient?.FullName</p>
+            <p><strong>Mobile:</strong> @Model.Patient?.MobileNo</p>
+            <p><strong>Email:</strong> @Model.Patient?.EmailID</p>
+            <p><strong>Gender:</strong> @(Enum.GetName(typeof(GenderEnum), Model.Patient?.Gender))</p>
+
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header bg-success text-white">Test Request Info</div>
+        <div class="card-body">
+            <p><strong>Request Date:</strong> @Model.TestRequest.TestRequestDate.ToString("dd MMM yyyy")</p>
+            <p><strong>Doctor:</strong> @Model.TestRequest.Doctor?.FullName</p>
+            <p><strong>Staff:</strong> @Model.TestRequest.Staff?.FullName</p>
+            <p><strong>Center:</strong> @Model.TestRequest.DiagnosticCenter?.CenterName</p>
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header bg-primary text-white">Tests</div>
+        <div class="card-body">
+            @if (Model.Tests != null && Model.Tests.Any())
+            {
+                <table class="table table-bordered">
+                    <thead>
+                        <tr>
+                            <th>Test Name</th>
+                            <th>Charges</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var t in Model.Tests)
+                        {
+                            <tr>
+                                <td>@t.Test?.TestName</td>
+                                <td>@t.Charges.ToString("0.00")</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            }
+            else
+            {
+                <p>No tests added.</p>
+            }
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header bg-warning">Discount Info</div>
+        <div class="card-body">
+            @if (Model.Discount != null)
+            {
+                <p><strong>Is Percentile:</strong> @(Model.Discount.IsPercentile ? "Yes" : "No")</p>
+                <p><strong>Percentage:</strong> @Model.Discount.PercentageAmt</p>
+                <p><strong>Amount:</strong> @Model.Discount.DiscountAmt</p>
+            }
+            else
+            {
+                <p>No discount applied.</p>
+            }
+        </div>
+    </div>
+
+    <div class="card mb-4">
+        <div class="card-header bg-success text-white">Payment Info</div>
+        <div class="card-body">
+            @if (Model.Payment != null)
+            {
+                <p><strong>Amount Paid:</strong> @Model.Payment.Amount.ToString("0.00")</p>
+                <p><strong>Payment Mode:</strong> @Model.Payment.PaymentMode?.PaymentModeName</p>
+                <p><strong>Paid By:</strong> @Model.Payment.Staff?.FullName</p>
+                <p><strong>Payment Date:</strong> @Model.Payment.PaymentDate.ToString("dd MMM yyyy")</p>
+            }
+            else
+            {
+                <p>No payment recorded.</p>
+            }
+        </div>
+    </div>
+
+    <a asp-action="Index" class="btn btn-secondary mt-3">Back to List</a>
+    <a asp-action="MakeReport" asp-route-id="@Model.TestRequest.TestRequestID" class="btn btn-warning mt-2">Make Report</a>
+
+</div>

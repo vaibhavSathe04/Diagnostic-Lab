@@ -1,0 +1,977 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <title>Index - Arsha Bootstrap Template</title>
+    <meta name="description" content="">
+    <meta name="keywords" content="">
+
+    <!-- Favicons -->
+    <link href="~/frontendassets/assets/img/favicon.png" rel="icon">
+    <link href="~/frontendassets/assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect">
+    <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600;1,700;1,800&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Jost:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- Vendor CSS Files -->
+    <link href="~/frontendassets/assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+    <link href="~/frontendassets/assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+    <link href="~/frontendassets/assets/vendor/aos/aos.css" rel="stylesheet">
+    <link href="~/frontendassets/assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+    <link href="~/frontendassets/assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+
+    <!-- Main CSS File -->
+    <link href="~/frontendassets/assets/css/main.css" rel="stylesheet">
+
+    <!-- =======================================================
+    * Template Name: Arsha
+    * Template URL: https://bootstrapmade.com/arsha-free-bootstrap-html-template-corporate/
+    * Updated: Feb 22 2025 with Bootstrap v5.3.3
+    * Author: BootstrapMade.com
+    * License: https://bootstrapmade.com/license/
+    ======================================================== -->
+</head>
+
+<body class="index-page">
+
+    <header id="header" class="header d-flex align-items-center fixed-top">
+        <div class="container-fluid container-xl position-relative d-flex align-items-center">
+
+            <a href="~/frontendassets/index.html" class="logo d-flex align-items-center me-auto">
+                <!-- Uncomment the line below if you also wish to use an image logo -->
+                <!-- <img src="assets/img/logo.webp" alt=""> -->
+                <h1 class="sitename">DIAGNOSTIC lAB</h1>
+            </a>
+
+            <nav id="navmenu" class="navmenu">
+                <ul>
+                    <li><a href="~/frontendassets/#hero" class="active">Home</a></li>
+                    <li><a href="~/frontendassets/#about">About</a></li>
+                    <li><a href="~/frontendassets/#services">Services</a></li>
+                    <li><a href="~/frontendassets/#portfolio">Portfolio</a></li>
+                    <li><a href="~/frontendassets/#team">Team</a></li>
+                    <li><a href="~/frontendassets/#pricing">Pricing</a></li>
+                    <li><a href="~/frontendassets/blog.html">Blog</a></li>
+                    <li class="dropdown">
+                        <a href="~/frontendassets/#"><span>SignIn</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
+                        <ul>
+                            @* <li><a asp-action="SignIn" asp-controller="ManageAdmin" asp-area="" >Admin</a></li> *@
+                            <li><a asp-action="SignIn" asp-controller="ManageDiagnosticCenter" asp-area="">DiagnosticCenter</a></li>
+                            <li><a asp-action="SignIn" asp-controller="ManageStaff" asp-area="">ManageStaff</a></li>
+                           @* hithe dropDown hothi (DeepDropDown) *@
+                            <li><a href="~/frontendassets/#">Dropdown 2</a></li>
+                            <li><a href="~/frontendassets/#">Dropdown 3</a></li>
+                            <li><a href="~/frontendassets/#">Dropdown 4</a></li>
+                        </ul>
+                    </li>
+                    
+                    <li><a href="~/frontendassets/#contact">Contact</a></li>
+                </ul>
+                <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+            </nav>
+
+            <a class="btn-getstarted" href="#about">Get Started</a>
+
+        </div>
+    </header>
+
+    <main class="main">
+
+        <!-- Hero Section -->
+        <section id="hero" class="hero section dark-background">
+
+            <div class="container">
+                <div class="row gy-4">
+                    <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center" data-aos="zoom-out">
+                        <h1> Health Always Come First</h1>
+                        <p>FAVER KO GUESS Nahi TEST Karo !!!</p>
+                        <div class="d-flex">
+                            <a href="~/frontendassets/#about" class="btn-get-started">Get Started</a>
+                            <a href="https://www.youtube.com/watch?v=Y7f98aduVJ8" class="glightbox btn-watch-video d-flex align-items-center"><i class="bi bi-play-circle"></i><span>Watch Video</span></a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 order-1 order-lg-2 hero-img" data-aos="zoom-out" data-aos-delay="200">
+                        <img src="~/frontendassets/assets/img/hero-img.png" class="img-fluid animated" alt="">
+                    </div>
+                </div>
+            </div>
+
+        </section><!-- /Hero Section -->
+        <!-- Clients Section -->
+        <section id="clients" class="clients section light-background">
+
+            <div class="container" data-aos="zoom-in">
+
+                <div class="swiper init-swiper">
+                    <script type="application/json" class="swiper-config">
+                        {
+                          "loop": true,
+                          "speed": 600,
+                          "autoplay": {
+                            "delay": 5000
+                          },
+                          "slidesPerView": "auto",
+                          "pagination": {
+                            "el": ".swiper-pagination",
+                            "type": "bullets",
+                            "clickable": true
+                          },
+                          "breakpoints": {
+                            "320": {
+                              "slidesPerView": 2,
+                              "spaceBetween": 40
+                            },
+                            "480": {
+                              "slidesPerView": 3,
+                              "spaceBetween": 60
+                            },
+                            "640": {
+                              "slidesPerView": 4,
+                              "spaceBetween": 80
+                            },
+                            "992": {
+                              "slidesPerView": 5,
+                              "spaceBetween": 120
+                            },
+                            "1200": {
+                              "slidesPerView": 6,
+                              "spaceBetween": 120
+                            }
+                          }
+                        }
+                    </script>
+                    <div class="swiper-wrapper align-items-center">
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-1.webp" class="img-fluid" alt=""></div>
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-2.webp" class="img-fluid" alt=""></div>
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-3.webp" class="img-fluid" alt=""></div>
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-4.webp" class="img-fluid" alt=""></div>
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-5.webp" class="img-fluid" alt=""></div>
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-6.webp" class="img-fluid" alt=""></div>
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-7.webp" class="img-fluid" alt=""></div>
+                        <div class="swiper-slide"><img src="~/frontendassets/assets/img/clients/clients-8.webp" class="img-fluid" alt=""></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </section><!-- /Clients Section -->
+        <!-- About Section -->
+        <section id="about" class="about section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>About Us</h2>
+            </div><!-- End Section Title -->
+
+            <div class="container">
+
+                <div class="row gy-4">
+
+                    <div class="col-lg-6 content" data-aos="fade-up" data-aos-delay="100">
+                        <p>
+                            We are a trusted diagnostic center committed to delivering high-quality medical testing services. Our goal is to support accurate diagnosis to enable timely and effective treatment.
+                        </p>
+                        <ul>
+                            <li><i class="bi bi-check2-circle"></i> <span>Experienced Doctors and Specialists</span></li>
+                            <li><i class="bi bi-check2-circle"></i> <span>Advanced Lab Equipment.</span></li>
+                            <li><i class="bi bi-check2-circle"></i> <span>Fast and Accurate Reports</span></li>
+                            <li><i class="bi bi-check2-circle"></i> <span>Fast and Accurate Reports</span></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                        <p>Welcome to Our Diagnostic Laboratory, a reliable center for accurate and affordable medical testing. We are committed to delivering high-quality diagnostic services that help in early detection, monitoring, and effective treatment of diseases.</p>
+                       
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section><!-- /About Section -->
+        <!-- Why Us Section -->
+        <section id="why-us" class="section why-us light-background" data-builder="section">
+
+            <div class="container-fluid">
+                <div class="row gy-4">
+
+                    <div class="col-lg-7 d-flex flex-column justify-content-center order-2 order-lg-1">
+                        <div class="content px-xl-5" data-aos="fade-up" data-aos-delay="100">
+                            <h3><span>Your Trusted Partner in Health - </span><strong>Diagnostic Laboratory Services</strong></h3>
+                            <p>
+                                Our state-of-the-art diagnostic laboratory is committed to delivering precise, fast, and reliable medical testing services.
+                                We leverage advanced technology and a skilled medical team to ensure accurate results that aid in timely diagnosis and treatment.
+                                Whether it's routine blood tests or specialized diagnostics, we are here to support your healthcare journey.
+                            </p>
+                        </div>
+
+                        <div class="faq-container px-xl-5" data-aos="fade-up" data-aos-delay="200">
+
+                            <div class="faq-item faq-active">
+                                <h3><span>01</span> What types of tests are available at the Diagnostic Lab?</h3>
+                                <div class="faq-content">
+                                    <p>We offer a wide range of tests including blood tests, urine analysis, lipid profile, liver function tests, kidney function tests, ECG, X-ray, and ultrasound services.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <div class="faq-item">
+                                <h3><span>02</span> How long does it take to receive test results?</h3>
+                                <div class="faq-content">
+                                    <p>Most routine test results are available within 24 hours. Some specialized tests may take up to 48-72 hours depending on the complexity.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <div class="faq-item">
+                                <h3><span>03</span> Is home sample collection available?</h3>
+                                <div class="faq-content">
+                                    <p>Yes, we provide convenient home sample collection services. You can book your appointment online or call our lab for scheduling a home visit.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <div class="faq-item">
+                                <h3><span>04</span> What are the lab’s operating hours and location?</h3>
+                                <div class="faq-content">
+                                    <p>We are open Monday to Saturday, from 7:00 AM to 8:00 PM. Our lab is located at MG Road, Pune – behind Shree Clinic.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <div class="faq-item">
+                                <h3><span>05</span> Are the reports available online?</h3>
+                                <div class="faq-content">
+                                    <p>Yes, all reports are accessible online through our secure patient portal. You will receive a login ID and password after your test is done.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <div class="col-lg-5 order-1 order-lg-2 why-us-img">
+                        <img src="~/frontendassets/assets/img/diagnostic-lab.png" class="img-fluid" alt="Diagnostic Lab" data-aos="zoom-in" data-aos-delay="100">
+                    </div>
+
+                </div>
+            </div>
+
+
+        </section><!-- /Why Us Section -->
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="row">
+
+                    <div class="col-lg-6 d-flex align-items-center">
+                        <img src="~/frontendassets/assets/img/illustration/illustration-10.webp" class="img-fluid" alt="">
+                    </div>
+
+                    <div class="col-lg-6 pt-4 pt-lg-0 content">
+
+                        <h3>Services Available at Our Diagnostic Center</h3>
+                        <p class="fst-italic">
+                            We provide accurate diagnostic services using advanced technology. Below are some of our key tests and facilities.
+                        </p>
+
+                        <div class="skills-content skills-animation">
+
+                            <div class="progress">
+                                <span class="skill"><span>Blood Test</span> <i class="val">100%</i></span>
+                                <div class="progress-bar-wrap">
+                                    <div class="progress-bar bg-success" role="progressbar" aria-valuenow="100" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress">
+                                <span class="skill"><span>X-Ray</span> <i class="val">90%</i></span>
+                                <div class="progress-bar-wrap">
+                                    <div class="progress-bar bg-info" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress">
+                                <span class="skill"><span>Ultrasound</span> <i class="val">80%</i></span>
+                                <div class="progress-bar-wrap">
+                                    <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                            <div class="progress">
+                                <span class="skill"><span>ECG</span> <i class="val">70%</i></span>
+                                <div class="progress-bar-wrap">
+                                    <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
+                                </div>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    </div>
+                </div>
+
+            </div>
+
+        </section><!-- /Skills Section -->       
+        <!-- Services Section -->
+        <section id="services" class="services section light-background">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Our Diagnostic Services</h2>
+                <p>We offer a wide range of advanced diagnostic tests to ensure accurate and timely healthcare insights.</p>
+            </div><!-- End Section Title -->
+
+            <div class="container">
+
+                <div class="row gy-4">
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="100">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-activity icon"></i></div>
+                            <h4><a href="#" class="stretched-link">Pathology Tests</a></h4>
+                            <p>Comprehensive blood, urine, and tissue tests for precise diagnosis and treatment planning.</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="200">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-bounding-box-circles icon"></i></div>
+                            <h4><a href="#" class="stretched-link">Digital X-Ray</a></h4>
+                            <p>High-quality imaging solutions for accurate assessment of bones, chest, and other areas.</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="300">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-calendar4-week icon"></i></div>
+                            <h4><a href="#" class="stretched-link">Ultrasound Scan</a></h4>
+                            <p>Safe and painless imaging for abdominal, pelvic, pregnancy-related, and organ diagnostics.</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                    <div class="col-xl-3 col-md-6 d-flex" data-aos="fade-up" data-aos-delay="400">
+                        <div class="service-item position-relative">
+                            <div class="icon"><i class="bi bi-broadcast icon"></i></div>
+                            <h4><a href="#" class="stretched-link">ECG & Cardiac Tests</a></h4>
+                            <p>Advanced heart monitoring services including ECG and other essential cardiac diagnostics.</p>
+                        </div>
+                    </div><!-- End Service Item -->
+
+                </div>
+
+            </div>
+
+        </section><!-- /Services Section -->
+        <!-- Work Process Section --><section id="work-process" class="work-process section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>How We Work</h2>
+                <p>Our step-by-step diagnostic process ensures efficiency, accuracy, and care at every stage of your visit.</p>
+            </div><!-- End Section Title -->
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="row gy-5">
+
+                    <!-- Step 1: Registration & Consultation -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                        <div class="steps-item">
+                            <div class="steps-image">
+                                <img src="~/frontendassets/assets/img/steps/steps-1.webp" alt="Step 1" class="img-fluid" loading="lazy">
+                            </div>
+                            <div class="steps-content">
+                                <div class="steps-number">01</div>
+                                <h3>Registration & Consultation</h3>
+                                <p>Our staff guides you through registration and a brief consultation to understand your health concerns and suggest appropriate tests.</p>
+                                <div class="steps-features">
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Walk-in or Online Registration</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Doctor/Staff Guidance</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Test Recommendations</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><!-- End Steps Item -->
+                    </div>
+
+                    <!-- Step 2: Test Sample Collection -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                        <div class="steps-item">
+                            <div class="steps-image">
+                                <img src="~/frontendassets/assets/img/steps/steps-2.webp" alt="Step 2" class="img-fluid" loading="lazy">
+                            </div>
+                            <div class="steps-content">
+                                <div class="steps-number">02</div>
+                                <h3>Sample Collection & Testing</h3>
+                                <p>Our trained technicians collect samples with care and precision, followed by timely and accurate test processing in our labs.</p>
+                                <div class="steps-features">
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Blood & Urine Collection</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>X-Ray & Ultrasound</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Real-time Monitoring</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><!-- End Steps Item -->
+                    </div>
+
+                    <!-- Step 3: Report & Follow-up -->
+                    <div class="col-lg-4" data-aos="fade-up" data-aos-delay="400">
+                        <div class="steps-item">
+                            <div class="steps-image">
+                                <img src="~/frontendassets/assets/img/steps/steps-3.webp" alt="Step 3" class="img-fluid" loading="lazy">
+                            </div>
+                            <div class="steps-content">
+                                <div class="steps-number">03</div>
+                                <h3>Report Delivery & Follow-Up</h3>
+                                <p>Get your reports quickly through online or physical formats. Follow-up consultations are available for further treatment planning.</p>
+                                <div class="steps-features">
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Fast Report Generation</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Online Access</span>
+                                    </div>
+                                    <div class="feature-item">
+                                        <i class="bi bi-check-circle"></i>
+                                        <span>Doctor Consultation</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div><!-- End Steps Item -->
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section><!-- /Work Process Section -->
+        <!-- Call To Action Section -->
+        <section id="call-to-action" class="call-to-action section dark-background">
+
+            <img src="~/frontendassets/assets/img/bg/bg-8.webp" alt="">
+
+            <div class="container">
+
+                <div class="row" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="col-xl-9 text-center text-xl-start">
+                        <h3>Book Your Diagnostic Test Now</h3>
+                        <p>Your health is our priority. Schedule your blood tests, X-rays, or full body checkups easily. Quick service, accurate results, and expert care—all in one place.</p>
+                    </div>
+                    <div class="col-xl-3 cta-btn-container text-center">
+                        <a class="cta-btn align-middle" href="~/Appointment/Book">Book Appointment</a>
+                    </div>
+                </div>
+
+            </div>
+
+        </section><!-- /Call To Action Section -->
+        <!-- Portfolio Section -->
+       
+        <!-- Team Section -->
+        <section id="team" class="team section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Our Medical Experts</h2>
+                <p>Meet our team of qualified doctors, pathologists, and lab technicians committed to delivering accurate diagnostics and compassionate care.</p>
+            </div><!-- End Section Title -->
+
+            <div class="container">
+
+                <div class="row gy-4">
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                        <div class="team-member d-flex align-items-start">
+                            <div class="pic"><img src="~/frontendassets/assets/img/person/person-m-7.webp" class="img-fluid" alt="Dr. Rajesh Patil"></div>
+                            <div class="member-info">
+                                <h4>Dr. Rajesh Patil</h4>
+                                <span>Senior Pathologist</span>
+                                <div class="social">
+                                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                                    <a href="#"><i class="bi bi-facebook"></i></a>
+                                    <a href="#"><i class="bi bi-instagram"></i></a>
+                                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- End Team Member -->
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                        <div class="team-member d-flex align-items-start">
+                            <div class="pic"><img src="~/frontendassets/assets/img/person/person-f-8.webp" class="img-fluid" alt="Dr. Sneha Joshi"></div>
+                            <div class="member-info">
+                                <h4>Dr. Sneha Joshi</h4>
+                                <span>Radiologist</span>
+                                <div class="social">
+                                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                                    <a href="#"><i class="bi bi-facebook"></i></a>
+                                    <a href="#"><i class="bi bi-instagram"></i></a>
+                                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- End Team Member -->
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                        <div class="team-member d-flex align-items-start">
+                            <div class="pic"><img src="~/frontendassets/assets/img/person/person-m-6.webp" class="img-fluid" alt="Dr. Anil Deshmukh"></div>
+                            <div class="member-info">
+                                <h4>Dr. Anil Deshmukh</h4>
+                                <span>Microbiologist</span>
+                                <div class="social">
+                                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                                    <a href="#"><i class="bi bi-facebook"></i></a>
+                                    <a href="#"><i class="bi bi-instagram"></i></a>
+                                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- End Team Member -->
+
+                    <div class="col-lg-6" data-aos="fade-up" data-aos-delay="400">
+                        <div class="team-member d-flex align-items-start">
+                            <div class="pic"><img src="~/frontendassets/assets/img/person/person-f-4.webp" class="img-fluid" alt="Ms. Pooja Kharat"></div>
+                            <div class="member-info">
+                                <h4>Ms. Pooja Kharat</h4>
+                                <span>Lab Technician</span>
+                                <div class="social">
+                                    <a href="#"><i class="bi bi-twitter-x"></i></a>
+                                    <a href="#"><i class="bi bi-facebook"></i></a>
+                                    <a href="#"><i class="bi bi-instagram"></i></a>
+                                    <a href="#"><i class="bi bi-linkedin"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- End Team Member -->
+
+                </div>
+
+            </div>
+
+        </section><!-- /Team Section -->
+        <!-- Pricing Section -->
+        <section id="pricing" class="pricing section light-background">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Test Pricing</h2>
+                <p>We offer affordable and transparent pricing for all diagnostic tests. No hidden charges – only accurate results you can trust.</p>
+            </div><!-- End Section Title -->
+            .....
+
+        </section><!-- /Pricing Section -->
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="testimonials section">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Patient Testimonials</h2>
+                <p>What our patients say about their experience at our Diagnostic Center</p>
+            </div><!-- End Section Title -->
+
+            <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+                <div class="swiper init-swiper">
+                    <script type="application/json" class="swiper-config">
+                        {
+                          "loop": true,
+                          "speed": 600,
+                          "autoplay": {
+                            "delay": 5000
+                          },
+                          "slidesPerView": "auto",
+                          "pagination": {
+                            "el": ".swiper-pagination",
+                            "type": "bullets",
+                            "clickable": true
+                          }
+                        }
+                    </script>
+                    <div class="swiper-wrapper">
+
+                        <!-- Testimonial 1 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="~/frontendassets/assets/img/person/person-m-9.webp" class="testimonial-img" alt="Patient Image">
+                                <h3>Ravi Kulkarni</h3>
+                                <h4>Patient - Blood Test</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Extremely professional lab staff. I got my reports the same day. Clean environment and fast service – truly reliable diagnostics!</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="~/frontendassets/assets/img/person/person-f-5.webp" class="testimonial-img" alt="Patient Image">
+                                <h3>Anita Desai</h3>
+                                <h4>Regular Health Checkup</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>I’ve been doing all my routine health tests here for the past 3 years. Reports are always accurate and on time. Best diagnostic center in town!</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="~/frontendassets/assets/img/person/person-f-12.webp" class="testimonial-img" alt="Patient Image">
+                                <h3>Pooja Nair</h3>
+                                <h4>Home Collection Service</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Booked test online and got samples collected at home. The technician was punctual and polite. Reports came on email and WhatsApp. Very convenient!</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 4 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="~/frontendassets/assets/img/person/person-m-12.webp" class="testimonial-img" alt="Patient Image">
+                                <h3>Amit Jadhav</h3>
+                                <h4>Emergency Testing</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Had to get an urgent RT-PCR test. This center handled everything quickly and shared the report in under 6 hours. Life saver!</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 5 -->
+                        <div class="swiper-slide">
+                            <div class="testimonial-item">
+                                <img src="~/frontendassets/assets/img/person/person-m-13.webp" class="testimonial-img" alt="Patient Image">
+                                <h3>Rahul Mehta</h3>
+                                <h4>Corporate Wellness Program</h4>
+                                <div class="stars">
+                                    <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                                </div>
+                                <p>
+                                    <i class="bi bi-quote quote-icon-left"></i>
+                                    <span>Our company arranged health screening here. They handled 100+ employees smoothly. Highly professional lab with great coordination.</span>
+                                    <i class="bi bi-quote quote-icon-right"></i>
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="swiper-pagination"></div>
+                </div>
+
+            </div>
+
+
+        </section><!-- /Testimonials Section -->
+        <!-- Faq 2 Section -->
+        <section id="faq-2" class="faq-2 section light-background">
+
+            <!-- Section Title -->
+            <div class="container section-title" data-aos="fade-up">
+                <h2>Frequently Asked Questions</h2>
+                <p>We’re here to help you understand your health better. Below are some of the most common questions asked by our patients regarding our diagnostic services.</p>
+            </div><!-- End Section Title -->
+
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-10">
+                        <div class="faq-container">
+
+                            <!-- FAQ 1 -->
+                            <div class="faq-item faq-active" data-aos="fade-up" data-aos-delay="200">
+                                <i class="faq-icon bi bi-question-circle"></i>
+                                <h3>How long does it take to get the test reports?</h3>
+                                <div class="faq-content">
+                                    <p>Most reports are available within 12–24 hours. Specialized tests may take longer. You will be notified via SMS/WhatsApp once the report is ready.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <!-- FAQ 2 -->
+                            <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                                <i class="faq-icon bi bi-question-circle"></i>
+                                <h3>Do you offer home sample collection services?</h3>
+                                <div class="faq-content">
+                                    <p>Yes, we offer convenient home collection services. You can book it online or call our center. Our technician will visit you at the scheduled time.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <!-- FAQ 3 -->
+                            <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                                <i class="faq-icon bi bi-question-circle"></i>
+                                <h3>Are your reports accepted by doctors and hospitals?</h3>
+                                <div class="faq-content">
+                                    <p>Absolutely. Our reports are digitally signed and accepted by all leading hospitals and doctors. We follow NABL/NABH-certified lab standards.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <!-- FAQ 4 -->
+                            <div class="faq-item" data-aos="fade-up" data-aos-delay="500">
+                                <i class="faq-icon bi bi-question-circle"></i>
+                                <h3>What are your center's working hours?</h3>
+                                <div class="faq-content">
+                                    <p>Our diagnostic center operates from 7:00 AM to 9:00 PM, all days including Sundays. Emergency tests are also handled with prior appointment.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                            <!-- FAQ 5 -->
+                            <div class="faq-item" data-aos="fade-up" data-aos-delay="600">
+                                <i class="faq-icon bi bi-question-circle"></i>
+                                <h3>Do I need to take an appointment before coming?</h3>
+                                <div class="faq-content">
+                                    <p>Appointments are recommended for faster service, but walk-ins are also welcome. You can book online, via our app, or by calling our reception.</p>
+                                </div>
+                                <i class="faq-toggle bi bi-chevron-right"></i>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </section><!-- /Faq 2 Section -->
+        <!-- Subscribe Section -->
+       
+        <!-- Recent Blog Postst Section -->
+      
+        <!-- Contact Section -->
+<section id="contact" class="contact section">
+
+    <div class="container section-title" data-aos="fade-up">
+        <h2>Contact Lab</h2>
+                <p>We are committed to providing accurate diagnostic services with compassion and care for every patient.</p>
+            </div>
+
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-4">
+
+            <div class="col-lg-5">
+                <div class="info-wrap">
+                    <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="200">
+                        <i class="bi bi-geo-alt flex-shrink-0"></i>
+                        <div>
+                            <h3>Address</h3>
+                            <p>@ViewBag.Address</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="300">
+                        <i class="bi bi-telephone flex-shrink-0"></i>
+                        <div>
+                            <h3>Call Us</h3>
+                            <p>@ViewBag.Phone</p>
+                        </div>
+                    </div>
+
+                    <div class="info-item d-flex" data-aos="fade-up" data-aos-delay="400">
+                        <i class="bi bi-envelope flex-shrink-0"></i>
+                        <div>
+                            <h3>Email Us</h3>
+                            <p>@ViewBag.Email</p>
+                        </div>
+                    </div>
+
+                    <iframe src="@ViewBag.MapURL" frameborder="0" style="border:0; width: 100%; height: 270px;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+
+            <div class="col-lg-7">
+                <form asp-action="Contact" method="post" class="php-email-form" data-aos="fade-up" data-aos-delay="200">
+                    <div class="row gy-4">
+                        <div class="col-md-6">
+                            <label class="pb-2">Your Name</label>
+                            <input type="text" name="Name" class="form-control" required />
+                        </div>
+
+                        <div class="col-md-6">
+                            <label class="pb-2">Your Email</label>
+                            <input type="email" name="Email" class="form-control" required />
+                        </div>
+
+                        <div class="col-md-12">
+                            <label class="pb-2">Subject</label>
+                            <input type="text" name="Subject" class="form-control" required />
+                        </div>
+
+                        <div class="col-md-12">
+                            <label class="pb-2">Message</label>
+                            <textarea name="Message" class="form-control" rows="10" required></textarea>
+                        </div>
+
+                        <div class="col-md-12 text-center">
+                            <div class="loading">Loading</div>
+                            <div class="error-message"></div>
+                            <div class="sent-message">Your message has been sent. Thank you!</div>
+                            <button type="submit">Send Message</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+
+        </div>
+    </div>
+</section>
+    </main>
+   
+
+    <footer id="footer" class="footer">
+
+        <div class="footer-newsletter">
+            <div class="container">
+                <div class="row justify-content-center text-center">
+                    <div class="col-lg-6">
+                        <h4>Join Our Health Newsletter</h4>
+                        <p>Subscribe to receive the latest updates, health tips, and diagnostic services from our center!</p>
+                        <form asp-action="Subscribe" method="post" class="php-email-form">
+                            <div class="newsletter-form">
+                                <input type="email" name="email" placeholder="Enter your email">
+                                <input type="submit" value="Subscribe">
+                            </div>
+                            <div class="loading">Loading</div>
+                            <div class="error-message"></div>
+                            <div class="sent-message">Thank you! You've been subscribed to our newsletter.</div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container footer-top">
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6 footer-about">
+                    <a href="~/Home/Index" class="d-flex align-items-center">
+                        <span class="sitename">Diagnostic Center</span>
+                    </a>
+                    <div class="footer-contact pt-3">
+                        <p>123 Health Avenue</p>
+                        <p>Pune, Maharashtra 411001</p>
+                        <p class="mt-3"><strong>Phone:</strong> <span>+91 98765 43210</span></p>
+                        <p><strong>Email:</strong> <span>contact@diagnocenter.com</span></p>
+                    </div>
+                </div>
+
+                
+                    <div class="container-fluid px-4">
+                       
+                    </div>
+                
+
+                <div class="col-lg-2 col-md-3 footer-links">
+                    <h4>Useful Links</h4>
+                    <ul>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">Home</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">About us</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">Services</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">Terms of service</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-2 col-md-3 footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">Web Design</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">Web Development</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">Product Management</a></li>
+                        <li><i class="bi bi-chevron-right"></i> <a href="~/frontendassets/#">Marketing</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-lg-4 col-md-12">
+                    <h4>Follow Us</h4>
+                    <p>Cras fermentum odio eu feugiat lide par naso tierra videa magna derita valies</p>
+                    <div class="social-links d-flex">
+                        <a href="~/frontendassets/"><i class="bi bi-twitter-x"></i></a>
+                        <a href="~/frontendassets/"><i class="bi bi-facebook"></i></a>
+                        <a href="~/frontendassets/"><i class="bi bi-instagram"></i></a>
+                        <a href="~/frontendassets/"><i class="bi bi-linkedin"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="container copyright text-center mt-4">
+            <p>© <span>Copyright</span> <strong class="px-1 sitename">Arsha</strong> <span>All Rights Reserved</span></p>
+            <div class="credits">
+                <!-- All the links in the footer should remain intact. -->
+                <!-- You can delete the links only if you've purchased the pro version. -->
+                <!-- Licensing information: https://bootstrapmade.com/license/ -->
+                <!-- Purchase the pro version with working PHP/AJAX contact form: [buy-url] -->
+                Designed by <a href="https://bootstrapmade.com/">BootstrapMade</a>
+            </div>
+        </div>
+        @RenderBody()
+    </footer>
+
+    <!-- Scroll Top -->
+    <a href="~/frontendassets/#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+
+    <!-- Preloader -->
+    <div id="preloader"></div>
+
+    <!-- Vendor JS Files -->
+    <script src="~/frontendassets/assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script src="~/frontendassets/assets/vendor/php-email-form/validate.js"></script>
+    <script src="~/frontendassets/assets/vendor/aos/aos.js"></script>
+    <script src="~/frontendassets/assets/vendor/glightbox/js/glightbox.min.js"></script>
+    <script src="~/frontendassets/assets/vendor/swiper/swiper-bundle.min.js"></script>
+    <script src="~/frontendassets/assets/vendor/waypoints/noframework.waypoints.js"></script>
+    <script src="~/frontendassets/assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="~/frontendassets/assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+
+    <!-- Main JS File -->
+    <script src="~/frontendassets/assets/js/main.js"></script>
+
+</body>
+
+</html>

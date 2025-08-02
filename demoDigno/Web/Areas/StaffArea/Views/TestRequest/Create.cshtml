@@ -1,0 +1,121 @@
+﻿@model TestRequestDto
+
+<div class="container-fluid py-5" style="background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%); min-height: 100vh;">
+    <div class="row justify-content-center">
+        <div class="col-md-7 col-lg-6 bg-white rounded-4 shadow-lg p-5">
+
+            <h2 class="text-center fw-bold text-primary mb-4">
+                <i class="fas fa-vial me-2" style="color: #6a11cb;"></i> Create New TestRequest
+            </h2>
+
+            <form asp-action="SearchByNo" method="get" asp-area="StaffArea" asp-controller="TestRequest" class="mb-4">
+                <div class="input-group">
+                    <input type="text" name="MobileNo" class="form-control" placeholder="Search Patient by Mobile No..." />
+                    <button class="btn btn-outline-primary" type="submit">
+                        <i class="fas fa-search"></i> Search
+                    </button>
+                </div>
+            </form>
+
+          
+            <form asp-action="Create" method="post" novalidate>
+                @Html.ValidationSummary(true, "", new { @class = "alert alert-danger" })
+
+                @if (TempData["NotFound"] != null)
+                {
+                    <div class="alert alert-warning">@TempData["NotFound"]</div>
+                }
+
+                <div class="form-floating mb-3">
+                    <input asp-for="FirstName" class="form-control" placeholder="First Name" />
+                    <label asp-for="FirstName"><i class="fas fa-user me-2 text-primary"></i> First Name</label>
+                    <span asp-validation-for="FirstName" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="LastName" class="form-control" placeholder="Last Name" />
+                    <label asp-for="LastName"><i class="fas fa-user me-2 text-primary"></i> Last Name</label>
+                    <span asp-validation-for="LastName" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="Address" class="form-control" placeholder="Address" />
+                    <label asp-for="Address"><i class="fas fa-map-marker-alt me-2 text-primary"></i> Address</label>
+                    <span asp-validation-for="Address" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="EmailID" class="form-control" placeholder="Email ID" />
+                    <label asp-for="EmailID"><i class="fas fa-envelope me-2 text-primary"></i> Email ID</label>
+                    <span asp-validation-for="EmailID" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="MobileNo" class="form-control" placeholder="Mobile Number" />
+                    <label asp-for="MobileNo"><i class="fas fa-phone me-2 text-primary"></i> Mobile No</label>
+                    <span asp-validation-for="MobileNo" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <select asp-for="Gender" asp-items="@Html.GetEnumSelectList<Core.Enums.GenderEnum>()" class="form-select">
+                        <option value="">Select Gender</option>
+                    </select>
+                    <label asp-for="Gender"><i class="fas fa-venus-mars me-2 text-primary"></i> Gender</label>
+                    <span asp-validation-for="Gender" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="DateOfBirth" type="date" class="form-control" placeholder="Date of Birth" />
+                    <label asp-for="DateOfBirth"><i class="fas fa-calendar-day me-2 text-primary"></i> Date of Birth</label>
+                    <span asp-validation-for="DateOfBirth" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="Age" class="form-control" placeholder="Age" />
+                    <label asp-for="Age"><i class="fas fa-user-clock me-2 text-primary"></i> Age</label>
+                    <span asp-validation-for="Age" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <select asp-for="StaffID" asp-items="@ViewBag.staffs" class="form-select">
+                        <option value="">Select Staff</option>
+                    </select>
+                    <label asp-for="StaffID"><i class="fas fa-user-nurse me-2 text-primary"></i> Staff</label>
+                    <span asp-validation-for="StaffID" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-4">
+                    <select asp-for="ReferalDoctorID" asp-items="@ViewBag.Doctors" class="form-select">
+                        <option value="">Select Doctor</option>
+                    </select>
+                    <label asp-for="ReferalDoctorID"><i class="fas fa-user-md me-2 text-primary"></i> Referral Doctor</label>
+                    <span asp-validation-for="ReferalDoctorID" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-4">
+                    <select asp-for="TestRequestStatus" asp-items="@Html.GetEnumSelectList<Core.Enums.StatusEnum>()" class="form-select" id="TestRequestStatus">
+                        <option value="">Select TestRequestStatus</option>
+                    </select>
+                    <label for="TestRequestStatus"><i class="fas fa-list-alt me-2 text-primary"></i> TestRequest Status</label>
+                    <span asp-validation-for="TestRequestStatus" class="text-danger small"></span>
+                </div>
+
+                <div class="form-floating mb-3">
+                    <input asp-for="ReportsInDays" class="form-control" placeholder="ReportsInDays" />
+                    <label asp-for="ReportsInDays"><i class="fas fa-user-clock me-2 text-primary"></i> Reports In Days</label>
+                    <span asp-validation-for="ReportsInDays" class="text-danger small"></span>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100 py-3 fs-5 rounded-pill shadow">
+                    <i class="fas fa-save me-2"></i> Save Test
+                </button>
+            </form>
+
+            <div class="text-center mt-4">
+                <a asp-action="Index" class="text-decoration-none fw-semibold text-primary">
+                    <i class="fas fa-arrow-left me-2"></i> Back to List
+                </a>
+            </div>
+        </div>
+    </div>
+</div>

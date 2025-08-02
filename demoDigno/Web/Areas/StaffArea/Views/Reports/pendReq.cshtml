@@ -1,0 +1,152 @@
+﻿@model List<Infra.Dtos.PendingReportDto>
+@{
+	ViewData["Title"] = "Pending Test Reports";
+	int sr = 1;
+}
+
+
+<style>
+	body {
+		font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+		background: #f8f9fa;
+	}
+
+	.report-container {
+		background: #ffffff;
+		padding: 35px;
+		border-radius: 12px;
+		box-shadow: 0 0 15px rgba(0,0,0,0.1);
+		margin-top: 30px;
+	}
+
+	.report-header {
+		text-align: center;
+		margin-bottom: 30px;
+	}
+
+		.report-header h2 {
+			font-weight: 700;
+			color: #0d6efd;
+		}
+
+		.report-header i {
+			color: #198754;
+			margin-right: 10px;
+		}
+
+	.table {
+		border-collapse: collapse;
+		width: 100%;
+	}
+
+		.table thead {
+			background-color: #0d6efd;
+			color: white;
+		}
+
+		.table th, .table td {
+			text-align: center;
+			vertical-align: middle !important;
+			padding: 12px;
+			border: 1px solid #dee2e6;
+		}
+
+	.table-striped tbody tr:nth-child(odd) {
+		background-color: #f2f6fc;
+	}
+
+	.alert-success {
+		background-color: #d1e7dd;
+		color: #0f5132;
+		padding: 15px;
+		border-radius: 8px;
+	}
+
+	.print-btn {
+		background-color: #198754;
+		color: white;
+		font-weight: 600;
+		padding: 10px 20px;
+		border-radius: 6px;
+	}
+
+		.print-btn i {
+			margin-right: 6px;
+		}
+
+	.no-print {
+		margin-top: 20px;
+		text-align: right;
+	}
+
+	/* Print styles */
+	@@media print {
+		.no-print {
+			display: none;
+		}
+
+		body {
+			-webkit-print-color-adjust: exact !important;
+			print-color-adjust: exact !important;
+			background: white;
+		}
+
+		.table thead {
+			background-color: #0d6efd !important;
+			color: white !important;
+		}
+
+		.table-striped tbody tr:nth-child(odd) {
+			background-color: #f2f6fc !important;
+		}
+
+		.table-bordered td, .table-bordered th {
+			border: 1px solid #000 !important;
+		}
+	}
+</style>
+
+<div class="container report-container">
+	<div class="report-header">
+		<h4 class="text-warning mb-3">
+			<i class="fas fa-hourglass-half me-2"></i> Pending Request Reports
+		</h4>
+	</div>
+
+	@if (!Model.Any())
+	{
+		<div class="alert alert-success text-center fw-bold">
+			<i class="fas fa-check-circle me-2"></i>All test reports are generated.
+		</div>
+	}
+	else
+	{
+		<table class="table table-bordered table-striped">
+			<thead>
+				<tr>
+					<th>Sr No</th>
+					<th>Test Request Date</th>
+					<th>Patient Name</th>
+					<th>Mobile No</th>
+				</tr>
+			</thead>
+			<tbody>
+				@foreach (var item in Model)
+				{
+					<tr>
+						<td>@(sr++)</td>
+						<td>@item.TestRequestDate.ToString("dd-MM-yyyy")</td>
+						<td>@item.PatientName</td>
+						<td>@item.MobileNo</td>
+					</tr>
+				}
+			</tbody>
+		</table>
+
+		<div class="no-print">
+			<button class="btn print-btn" onclick="window.print()">
+				<i class="fas fa-print"></i> Print
+			</button>
+		</div>
+	}
+</div>

@@ -1,0 +1,168 @@
+﻿@model TestReportFullDto
+
+<!-- Stylish and Print-Friendly CSS -->
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    .report-header {
+        text-align: center;
+        margin-bottom: 30px;
+        border-bottom: 2px solid #007bff;
+        padding-bottom: 10px;
+    }
+
+        .report-header h2 {
+            color: #007bff;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .report-header h5 {
+            color: #444;
+            margin-bottom: 5px;
+        }
+
+        .report-header p {
+            color: #555;
+            font-size: 1rem;
+        }
+
+    .patient-info {
+        background: #f4f8fb;
+        padding: 20px 30px;
+        border-left: 5px solid #0d6efd;
+        border-radius: 8px;
+        margin-bottom: 30px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.06);
+    }
+
+        .patient-info .row > div {
+            margin-bottom: 10px;
+        }
+
+    .info-label {
+        font-weight: 600;
+        color: #333;
+    }
+
+    .info-value {
+        font-size: 1.05rem;
+        color: #0d6efd;
+    }
+
+    .report-table th {
+        background-color: #007bff;
+        color: white;
+        text-align: center;
+    }
+
+    .report-table td {
+        text-align: center;
+        vertical-align: middle;
+    }
+
+    .report-remark {
+        background-color: #fff8e1;
+        padding: 15px 25px;
+        border-radius: 6px;
+        font-size: 1.05rem;
+        box-shadow: 0 0 6px rgba(0, 0, 0, 0.05);
+        margin-top: 30px;
+    }
+
+    .action-buttons {
+        margin-top: 40px;
+        text-align: center;
+    }
+
+    /* Print-specific styles */
+    @@media print {
+        .action-buttons {
+            display: none !important;
+        }
+
+        body {
+            -webkit-print-color-adjust: exact !important;
+            background: white;
+        }
+
+        table {
+            page-break-inside: avoid;
+        }
+    }
+</style>
+
+<!-- Diagnostic Center Header -->
+@await Component.InvokeAsync("TestReportVC")
+
+@if (Model != null)
+{
+    <!-- Patient Info -->
+    <div class="patient-info">
+        <div class="row">
+            <div class="col-md-6">
+                <div class="info-label">Patient Name:</div>
+                <div class="info-value">@Model.PatientName</div>
+            </div>
+            <div class="col-md-3">
+                <div class="info-label">Age:</div>
+                <div class="info-value">@Model.Age</div>
+            </div>
+            <div class="col-md-3">
+                <div class="info-label">Gender:</div>
+                <div class="info-value">@Model.Gender</div>
+            </div>
+        </div>
+        <div class="row mt-2">
+            <div class="col-md-4">
+                <div class="info-label">Report Date:</div>
+                <div class="info-value">@Model.ReportDate.ToString("dd-MM-yyyy")</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Test Table -->
+    <table class="table table-bordered report-table">
+        <thead>
+            <tr>
+                <th>Test Name</th>
+                <th>Standard Value</th>
+                <th>Actual Value</th>
+                <th>Unit</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var item in Model.TestDetails)
+            {
+                <tr>
+                    <td>@item.TestName</td>
+                    <td>@item.StandardValue</td>
+                    <td>@item.ActualValue</td>
+                    <td>@item.UnitName</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    <!-- Remark -->
+    <div class="report-remark">
+        <strong>Report Remark:</strong>
+        <p>@Model.ReportRemark</p>
+    </div>
+
+    <!-- Buttons -->
+    <div class="action-buttons">
+        <a asp-action="Index" class="btn btn-outline-secondary btn-lg me-3 rounded-pill px-4 shadow-sm">
+            <i class="fas fa-arrow-left me-1"></i> Back
+        </a>
+        <button class="btn btn-primary btn-lg rounded-pill px-5 shadow-sm" onclick="window.print()">
+            <i class="fas fa-print me-2"></i> Print Report
+        </button>
+    </div>
+}
+else
+{
+    <div class="alert alert-warning">No Report Data Found.</div>
+}

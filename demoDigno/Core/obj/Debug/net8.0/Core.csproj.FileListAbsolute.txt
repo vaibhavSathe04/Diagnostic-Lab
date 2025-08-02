@@ -1,0 +1,127 @@
+D:\_Final Project_\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.deps.json
+D:\_Final Project_\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.dll
+D:\_Final Project_\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.pdb
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.dll
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\refint\Core.dll
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.pdb
+D:\_Final Project_\DiagnoLab.Com\Core\obj\Debug\net8.0\ref\Core.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.deps.json
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.pdb
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\refint\Core.dll
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.pdb
+D:\_Final Project_ - Copy\DiagnoLab.Com\Core\obj\Debug\net8.0\ref\Core.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.deps.json
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.pdb
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\refint\Core.dll
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.pdb
+C:\Users\percy\Downloads\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\ref\Core.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.deps.json
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.pdb
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\refint\Core.dll
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.pdb
+C:\Users\Vaibhav Sathe\OneDrive\Documents\DiagnoLab.Com[2]\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\ref\Core.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.deps.json
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\bin\Debug\net8.0\Core.pdb
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\refint\Core.dll
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\Core.pdb
+D:\_NewFinalProject_\DiagnoLab.Com\DiagnoLab.Com\DiagnoLab.Com\Core\obj\Debug\net8.0\ref\Core.dll
+D:\Final_Project_BackUp_\NewProject\Core\bin\Debug\net8.0\Core.deps.json
+D:\Final_Project_BackUp_\NewProject\Core\bin\Debug\net8.0\Core.dll
+D:\Final_Project_BackUp_\NewProject\Core\bin\Debug\net8.0\Core.pdb
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\Core.dll
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\Core.pdb
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\ref\Core.dll
+D:\Final_Project_BackUp_\NewProject\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\VaibhavDinkarSathe\Core\bin\Debug\net8.0\Core.deps.json
+D:\VaibhavDinkarSathe\Core\bin\Debug\net8.0\Core.dll
+D:\VaibhavDinkarSathe\Core\bin\Debug\net8.0\Core.pdb
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\Core.dll
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\refint\Core.dll
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\Core.pdb
+D:\VaibhavDinkarSathe\Core\obj\Debug\net8.0\ref\Core.dll
+D:\_Final-DiagnoLabProject_\Core\bin\Debug\net8.0\Core.deps.json
+D:\_Final-DiagnoLabProject_\Core\bin\Debug\net8.0\Core.dll
+D:\_Final-DiagnoLabProject_\Core\bin\Debug\net8.0\Core.pdb
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\Core.dll
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\refint\Core.dll
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\Core.pdb
+D:\_Final-DiagnoLabProject_\Core\obj\Debug\net8.0\ref\Core.dll
+D:\_Final Project_\DiagnosticLab\Core\bin\Debug\net8.0\Core.deps.json
+D:\_Final Project_\DiagnosticLab\Core\bin\Debug\net8.0\Core.dll
+D:\_Final Project_\DiagnosticLab\Core\bin\Debug\net8.0\Core.pdb
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\Core.dll
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\refint\Core.dll
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\Core.pdb
+D:\_Final Project_\DiagnosticLab\Core\obj\Debug\net8.0\ref\Core.dll
+D:\Demo\demoDigno\Core\bin\Debug\net8.0\Core.deps.json
+D:\Demo\demoDigno\Core\bin\Debug\net8.0\Core.dll
+D:\Demo\demoDigno\Core\bin\Debug\net8.0\Core.pdb
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\Core.dll
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\Core.pdb
+D:\Demo\demoDigno\Core\obj\Debug\net8.0\ref\Core.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\bin\Debug\net8.0\Core.deps.json
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\bin\Debug\net8.0\Core.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\bin\Debug\net8.0\Core.pdb
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\Core.csproj.AssemblyReference.cache
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\Core.AssemblyInfoInputs.cache
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\Core.AssemblyInfo.cs
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\Core.csproj.CoreCompileInputs.cache
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\Core.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\refint\Core.dll
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\Core.pdb
+D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Core\obj\Debug\net8.0\ref\Core.dll

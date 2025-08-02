@@ -1,0 +1,92 @@
+﻿@model Infra.Dtos.TestRequestTestDto
+
+@{
+    ViewBag.Title = "Add Test";
+    var testList = ViewBag.Tests as List<SelectListItem>;
+}
+
+<div class="container py-5" style="min-height: 100vh; background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);">
+    <div class="row justify-content-center">
+        <div class="col-lg-10 col-md-12 bg-white shadow rounded-4 p-5">
+
+            <h2 class="text-center fw-bold text-primary mb-5">
+                <i class="fas fa-vial me-2 text-success"></i> Add Tests to Request
+            </h2>
+
+            <form asp-action="AddTest" method="post">
+                <input type="hidden" asp-for="TestRequestID" />
+                <input type="hidden" asp-for="DiagnoCenterID" />
+
+                @for (int i = 0; i < 7; i++)
+                {
+                    <div class="row mb-4 align-items-end border-bottom pb-3">
+                        <div class="col-md-7">
+                            <label class="form-label fw-semibold text-muted">
+                                <i class="fas fa-flask text-primary me-2"></i>Test Name
+                            </label>
+                            <select class="form-select shadow-sm" name="Tests[@i].TestID">
+                                <option value="">-- Select Test --</option>
+                                @foreach (var item in testList)
+                                {
+                                    <option value="@item.Value">@item.Text</option>
+                                }
+                            </select>
+                        </div>
+                        <div class="col-md-5">
+                            <label class="form-label fw-semibold text-muted">
+                                <i class="fas fa-rupee-sign text-primary me-2"></i>Charges
+                            </label>
+                            <input type="number" step="0.01" class="form-control shadow-sm" name="Tests[@i].Charges" placeholder="Enter Charges" />
+                        </div>
+                    </div>
+                }
+
+                <div class="text-center mt-5">
+                    <button type="submit" class="btn btn-success btn-lg rounded-pill px-5 shadow-sm me-3">
+                        <i class="fas fa-save me-2"></i>Save Tests
+                    </button>
+                    <a asp-action="Index" asp-controller="TestRequest" asp-area="StaffArea" class="btn btn-outline-secondary btn-lg rounded-pill px-5 shadow-sm">
+                        <i class="fas fa-arrow-left me-2"></i>Back
+                    </a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+</div>
+
+
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const testDropdowns = document.querySelectorAll("select[name^='Tests']");
+
+            const testRequestId = document.querySelector("input[name='TestRequestID']").value;
+
+            testDropdowns.forEach(function (dropdown, index) {
+                dropdown.addEventListener("change", function () {
+                    const selectedTestId = this.value;
+                    const chargesInput = document.querySelector(`input[name='Tests[${index}].Charges']`);
+
+                    if (selectedTestId) {
+                        fetch(`/StaffArea/TestRequest/GetTestCharges?testId=${selectedTestId}&testRequestId=${testRequestId}`)
+                            .then(response => response.json())
+                            .then(data => {
+                                if (data.success) {
+                                    chargesInput.value = data.charges;
+                                    chargesInput.readOnly = true;
+                                } else {
+                                    chargesInput.value = '';
+                                    chargesInput.readOnly = false;
+                                }
+                            });
+                    } else {
+                        chargesInput.value = '';
+                        chargesInput.readOnly = false;
+                    }
+                });
+            });
+        });
+    </script>
+}

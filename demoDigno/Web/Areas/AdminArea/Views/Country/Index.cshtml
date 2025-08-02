@@ -1,0 +1,40 @@
+﻿@model IEnumerable<Country>
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Country List</h5>
+            <!-- Bordered Table -->
+            <a asp-action="Create" class="btn btn-success"> Create </a>
+            <hr />
+           
+            <table class="table table-bordered">
+            <thead class="table-dark">
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Country Name</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @{
+                        int srno = 1;
+                    }
+                    @foreach (var temp in Model)
+                    {
+                        <tr>
+                            <th scope="row">@srno</th>
+                            <td>@temp.CountryName</td>
+                            <td>
+                            <a class="btn btn-sm btn-warning" asp-action="Edit" asp-route-id="@temp.CountryID" class="btn btn-warning"><i class="fa fa-edit"></i> Edit </a>
+                            <a class="btn btn-sm btn-danger" asp-action="Delete" asp-route-id="@temp.CountryID" class="btn btn-danger"><i class="fa fa-trash"></i> Delete </a>
+                            </td>
+                        </tr>
+                        srno++;
+                    }
+                </tbody>
+            </table>
+            <!-- End Bordered Table -->
+
+
+
+        </div>
+    </div>

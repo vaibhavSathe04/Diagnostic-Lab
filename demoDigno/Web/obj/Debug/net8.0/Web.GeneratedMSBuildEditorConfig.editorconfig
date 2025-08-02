@@ -1,0 +1,381 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Web
+build_property.RootNamespace = Web
+build_property.ProjectDir = D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Web\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = D:\Final_ProjectBakup_DiagnosticCenter_\Fianl_CompleteProject_DiagnosticCenter_\demoDigno\Web
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/AdminHome/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXEFkbWluSG9tZVxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/AdminHome/EditProfile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXEFkbWluSG9tZVxFZGl0UHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/AdminHome/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXEFkbWluSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/AdminHome/Signout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXEFkbWluSG9tZVxTaWdub3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/City/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXENpdHlcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/City/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXENpdHlcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/City/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXENpdHlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Country/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXENvdW50cnlcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Country/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXENvdW50cnlcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Country/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXENvdW50cnlcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/DiagnosticCenter/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXERpYWdub3N0aWNDZW50ZXJcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/DiagnosticCenter/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXERpYWdub3N0aWNDZW50ZXJcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/DiagnosticCenter/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXERpYWdub3N0aWNDZW50ZXJcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Employee/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXEVtcGxveWVlXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Employee/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXEVtcGxveWVlXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Employee/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXEVtcGxveWVlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/PaymentMode/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFBheW1lbnRNb2RlXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/PaymentMode/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFBheW1lbnRNb2RlXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/PaymentMode/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFBheW1lbnRNb2RlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Reports/centrColl.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFJlcG9ydHNcY2VudHJDb2xsLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Reports/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFJlcG9ydHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/Shared/_AdminLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFNoYXJlZFxfQWRtaW5MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/State/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFN0YXRlXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/State/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFN0YXRlXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/State/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFN0YXRlXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestGroup/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RHcm91cFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestGroup/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RHcm91cFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestGroup/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RHcm91cFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestMethod/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RNZXRob2RcQ3JlYXRlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestMethod/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RNZXRob2RcRWRpdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestMethod/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RNZXRob2RcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestUnit/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RVbml0XENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestUnit/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RVbml0XEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/TestUnit/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXFRlc3RVbml0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXF9WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/AdminArea/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcQWRtaW5BcmVhXFZpZXdzXF9WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/CollectionCenter/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcQ29sbGVjdGlvbkNlbnRlclxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/CollectionCenter/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcQ29sbGVjdGlvbkNlbnRlclxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/CollectionCenter/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcQ29sbGVjdGlvbkNlbnRlclxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Department/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRGVwYXJ0bWVudFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Department/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRGVwYXJ0bWVudFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Department/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRGVwYXJ0bWVudFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/DiagnoCenterHome/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRGlhZ25vQ2VudGVySG9tZVxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/DiagnoCenterHome/EditProfile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRGlhZ25vQ2VudGVySG9tZVxFZGl0UHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/DiagnoCenterHome/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRGlhZ25vQ2VudGVySG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/DiagnoCenterHome/Signout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRGlhZ25vQ2VudGVySG9tZVxTaWdub3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Doctor/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRG9jdG9yXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Doctor/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRG9jdG9yXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Doctor/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcRG9jdG9yXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Shared/_DiagnosticLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcU2hhcmVkXF9EaWFnbm9zdGljTGF5b3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Test/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcVGVzdFxDcmVhdGUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Test/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcVGVzdFxEZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Test/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcVGVzdFxFZGl0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/Test/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcVGVzdFxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/DiagnosticCenterArea/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcRGlhZ25vc3RpY0NlbnRlckFyZWFcVmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/Reports/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFJlcG9ydHNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/Reports/pendReq.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFJlcG9ydHNccGVuZFJlcS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/Shared/_StaffLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFNoYXJlZFxfU3RhZmZMYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/StaffHome/ChangePassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFN0YWZmSG9tZVxDaGFuZ2VQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/StaffHome/EditProfile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFN0YWZmSG9tZVxFZGl0UHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/StaffHome/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFN0YWZmSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/StaffHome/SignOut.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFN0YWZmSG9tZVxTaWduT3V0LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/Staff/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFN0YWZmXENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/Staff/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFN0YWZmXEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/Staff/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFN0YWZmXEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestReport/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXBvcnRcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestReport/ViewReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXBvcnRcVmlld1JlcG9ydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/AddPayment.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XEFkZFBheW1lbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/AddTest.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XEFkZFRlc3QuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/AddText.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XEFkZFRleHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/Create.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XENyZWF0ZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/Details.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XERldGFpbHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/Edit.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XEVkaXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XEluZGV4LmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/TestRequest/MakeReport.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXFRlc3RSZXF1ZXN0XE1ha2VSZXBvcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXF9WaWV3SW1wb3J0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Areas/StaffArea/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = QXJlYXNcU3RhZmZBcmVhXFZpZXdzXF9WaWV3U3RhcnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/Home/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/ManageAdmin/SignIn.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFuYWdlQWRtaW5cU2lnbkluLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/ManageDiagnosticCenter/SignIn.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFuYWdlRGlhZ25vc3RpY0NlbnRlclxTaWduSW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/ManageStaff/SignIn.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFuYWdlU3RhZmZcU2lnbkluLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/ManyStaff/SignIn.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcTWFueVN0YWZmXFNpZ25Jbi5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/Shared/Components/CenterInfoVC/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcQ2VudGVySW5mb1ZDXERlZmF1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/Shared/Components/TestReportVC/Default.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXENvbXBvbmVudHNcVGVzdFJlcG9ydFZDXERlZmF1bHQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/Shared/_FrontendLayout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Gcm9udGVuZExheW91dC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[D:/Final_ProjectBakup_DiagnosticCenter_/Fianl_CompleteProject_DiagnosticCenter_/demoDigno/Web/Views/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 

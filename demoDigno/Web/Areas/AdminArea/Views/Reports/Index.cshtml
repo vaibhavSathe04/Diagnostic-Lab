@@ -1,0 +1,109 @@
+﻿@model List<CollectionByCenterReportDto>
+@{
+    ViewData["Title"] = "Diagnostic Center Wise Collection";
+    int sr = 1;
+    decimal grandTotalAmount = 0;
+    decimal grandTotalPaid = 0;
+}
+
+<!-- Font Awesome for icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+<style>
+    .report-container {
+        background: linear-gradient(135deg, #e3f2fd, #ffffff);
+        border-radius: 12px;
+        padding: 30px;
+        box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        margin-bottom: 30px;
+    }
+
+    .report-header {
+        font-size: 1.8rem;
+        font-weight: 600;
+        color: #1565c0;
+        margin-bottom: 20px;
+        border-bottom: 3px solid #1976d2;
+        padding-bottom: 10px;
+    }
+
+    .table th, .table td {
+        vertical-align: middle;
+    }
+
+    .table tbody tr:hover {
+        background-color: #f1f8ff;
+        transition: 0.2s;
+    }
+
+    .table tfoot {
+        background-color: #e0e0e0;
+        font-weight: bold;
+    }
+
+    @@media print {
+        .no-print
+
+    {
+        display: none;
+    }
+
+    body {
+        background: white;
+    }
+
+    }
+</style>
+
+<div class="report-container">
+    <div class="report-header">
+        <i class="fas fa-clinic-medical"></i> @ViewData["Title"]
+    </div>
+
+    @if (Model != null && Model.Count > 0)
+    {
+        <table class="table table-bordered table-striped">
+            <thead class="table-primary">
+                <tr>
+                    <th>Sr No</th>
+                    <th>Diagnostic Center</th>
+                    <th>Total Amount (₹)</th>
+                    <th>Total Paid (₹)</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    grandTotalAmount += item.TotalAmount;
+                    grandTotalPaid += item.TotalPaid;
+
+                    <tr>
+                        <td>@(sr++)</td>
+                        <td>@item.CenterName</td>
+                        <td>@item.TotalAmount.ToString("0.00")</td>
+                        <td>@item.TotalPaid.ToString("0.00")</td>
+                    </tr>
+                }
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="2" class="text-end">Grand Total</td>
+                    <td>@grandTotalAmount.ToString("0.00")</td>
+                    <td>@grandTotalPaid.ToString("0.00")</td>
+                </tr>
+            </tfoot>
+        </table>
+
+        <div class="text-end no-print mt-3">
+            <button class="btn btn-success" onclick="window.print()">
+                <i class="fas fa-print"></i> Print
+            </button>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-warning">
+            <i class="fas fa-exclamation-circle"></i> No collection data available.
+        </div>
+    }
+</div>

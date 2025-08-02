@@ -1,0 +1,79 @@
+﻿@model Staff
+
+<div class="col-lg-8 mx-auto">
+    <div class="card shadow-lg border-0 rounded-4 mt-4">
+        <div class="card-header bg-primary text-white rounded-top-4">
+            <h5 class="mb-0"><i class="fa fa-user-plus me-2"></i>New Staff Registration</h5>
+        </div>
+
+        <div class="card-body">
+            <form class="row g-3" asp-action="Create" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger mb-2"></div>
+
+                <div class="col-md-6">
+                    <label asp-for="FirstName" class="form-label"><i class="fa fa-user me-1"></i>First Name</label>
+                    <input asp-for="FirstName" class="form-control" placeholder="Enter first name" />
+                    <span asp-validation-for="FirstName" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="LastName" class="form-label"><i class="fa fa-user me-1"></i>Last Name</label>
+                    <input asp-for="LastName" class="form-control" placeholder="Enter last name" />
+                    <span asp-validation-for="LastName" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="EmailID" class="form-label"><i class="fa fa-envelope me-1"></i>Email</label>
+                    <input asp-for="EmailID" class="form-control" placeholder="Enter email address" />
+                    <span asp-validation-for="EmailID" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="MobileNo" class="form-label"><i class="fa fa-phone me-1"></i>Mobile No</label>
+                    <input asp-for="MobileNo" class="form-control" placeholder="Enter mobile number" />
+                    <span asp-validation-for="MobileNo" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="Address" class="form-label"><i class="fa fa-location-dot me-1"></i>Address</label>
+                    <input asp-for="Address" class="form-control" placeholder="Enter address" />
+                    <span asp-validation-for="Address" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="Role" class="form-label"><i class="fa fa-briefcase me-1"></i>Role</label>
+                    <select asp-for="Role" asp-items="@Html.GetEnumSelectList<Core.Enums.RoleEnum>()" class="form-select">
+                        <option value="">Select Role</option>
+                    </select>
+                    <span asp-validation-for="Role" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label asp-for="Password" class="form-label"><i class="fa fa-lock me-1"></i>Password</label>
+                    <input asp-for="Password" class="form-control" placeholder="Enter password" />
+                    <span asp-validation-for="Password" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-12">
+                    <label asp-for="DiagnoCenterID" class="form-label"><i class="fa fa-hospital me-1"></i>Diagnostic Center</label>
+                    <select asp-for="DiagnoCenterID" asp-items="@ViewBag.diagnocenter" class="form-select">
+                        <option value="">Select Diagnostic Center</option>
+                    </select>
+                    <span asp-validation-for="DiagnoCenterID" class="text-danger"></span>
+                </div>
+
+                <div class="col-12 d-flex justify-content-center gap-3 mt-4">
+                    <button type="submit" class="btn btn-success px-4">
+                        <i class="fa fa-save me-1"></i>Save
+                    </button>
+                    <button type="reset" class="btn btn-secondary px-4">
+                        <i class="fa fa-rotate-left me-1"></i>Reset
+                    </button>
+                    <a asp-action="Index" class="btn btn-info text-white px-4">
+                        <i class="fa fa-arrow-left me-1"></i>Back
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

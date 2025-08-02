@@ -1,0 +1,53 @@
+﻿@model IEnumerable<DiagnosticCenter>
+<div class="card">
+    <div class="card-body">
+        <h5 class="card-title">DiagnosticCenter List</h5>
+        <!-- Bordered Table -->
+        <a asp-action="Create" class="btn btn-success"> Create </a>
+        <hr />
+        
+        <table class="table table-bordered">
+            <thead class="table-dark">
+                <tr>
+                    <th scope="col">#</th>
+                    <th scope="col">DiagnosticCompany</th>
+                    <th scope="col">CenterName</th>
+                    <th scope="col">Address</th>
+                    <th scope="col">EmailID</th>
+                    <th scope="col">MobileNo</th>
+                    <th scope="col">ContactPerson</th>
+                    <th scope="col">ContactNo</th>
+                    <th scope="col">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @{
+                    int srno = 1;
+                }
+                @foreach (var temp in Model)
+                {
+                    <tr>
+                        <th scope="row">@srno</th>
+                        <td>@temp.DiagnosticCompany.DiagnosticComapanyName</td>
+                        <td>@temp.CenterName</td>
+                        <td>@temp.Address</td>
+                        <td>@temp.EmailID</td>
+                        <td>@temp.MobileNo</td>
+                        <td>@temp.ConatactPerson</td>
+                        <td>@temp.ContactNo</td>
+
+                        <td>
+                            <a asp-action="Edit" asp-route-id="@temp.DiagnoCenterID" class="btn btn-warning"><i class="fa fa-edit"></i> Edit </a>
+                            <a asp-action="Delete" asp-route-id="@temp.DiagnoCenterID" class="btn btn-danger"><i class="fa fa-trash"></i> Delete </a>
+                        </td>
+                    </tr>
+                    srno++;
+                }
+            </tbody>
+        </table>
+        <!-- End Bordered Table -->
+
+
+
+    </div>
+</div>

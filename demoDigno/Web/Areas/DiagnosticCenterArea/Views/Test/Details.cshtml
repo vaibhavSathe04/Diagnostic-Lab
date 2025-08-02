@@ -1,0 +1,99 @@
+﻿@model TestDto
+
+<div class="container my-5">
+    <div class="row mb-4">
+        <div class="col-12">
+            <h2 class="text-center fw-bold text-primary mb-4" style="letter-spacing: 1.5px;">
+                <i class="fas fa-vials text-purple me-2" style="color:#6a11cb;"></i> Test Details
+            </h2>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted text-uppercase d-flex align-items-center mb-2">
+                        <i class="fas fa-flask me-2 text-primary"></i>Test Name
+                    </h6>
+                    <p class="mb-0 fs-5 text-break">@Model.TestName</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted text-uppercase d-flex align-items-center mb-2">
+                        <i class="fas fa-align-left me-2 text-primary"></i>Test Description
+                    </h6>
+                    <p class="mb-0 fs-5 text-break">@Model.TestDescription</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted text-uppercase d-flex align-items-center mb-2">
+                        <i class="fas fa-file-alt me-2 text-primary"></i>Report Note
+                    </h6>
+                    <p class="mb-0 fs-5 text-break">@Model.TestReportNote</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted text-uppercase d-flex align-items-center mb-2">
+                        <i class="fas fa-indian-rupee-sign me-2 text-primary"></i>Charges
+                    </h6>
+                    <p class="mb-0 fs-5">₹ @Model.Charges</p>
+                </div>
+            </div>
+        </div>
+
+        
+
+       
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted text-uppercase d-flex align-items-center mb-2">
+                        <i class="fas fa-list-alt me-2 text-primary"></i>Value Type
+                    </h6>
+                    <p class="mb-0 fs-5">@Model.ValueType</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted text-uppercase d-flex align-items-center mb-2">
+                        <i class="fas fa-sort-numeric-up me-2 text-primary"></i>First Value
+                    </h6>
+                    <p class="mb-0 fs-5">@Model.FirstValue</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+            <div class="card shadow-sm h-100">
+                <div class="card-body">
+                    <h6 class="text-muted text-uppercase d-flex align-items-center mb-2">
+                        <i class="fas fa-sort-numeric-down me-2 text-primary"></i>Last Value
+                    </h6>
+                    <p class="mb-0 fs-5">@Model.LastValue</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mt-4 text-end">
+        <a asp-action="Index" class="btn btn-outline-primary rounded-pill px-4 py-2 fw-semibold">
+            <i class="fas fa-arrow-left me-2"></i>Back to List
+        </a>
+    </div>
+</div>

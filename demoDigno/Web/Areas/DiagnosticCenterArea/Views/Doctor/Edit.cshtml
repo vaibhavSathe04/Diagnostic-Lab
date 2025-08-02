@@ -1,0 +1,83 @@
+﻿@model Doctor
+
+
+
+<div class="container mt-5">
+    <div class="card shadow-lg border-0 rounded-4">
+        <div class="card-header bg-warning text-dark rounded-top-4">
+            <h4 class="mb-0"><i class="fas fa-user-edit me-2"></i>Edit Doctor</h4>
+        </div>
+
+        <div class="card-body bg-light">
+            <form class="row g-4" asp-action="Edit" method="post">
+                <input type="hidden" asp-for="DoctorID" />
+
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">First Name</label>
+                    <input class="form-control" asp-for="FirstName" />
+                    <span asp-validation-for="FirstName" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Last Name</label>
+                    <input class="form-control" asp-for="LastName" />
+                    <span asp-validation-for="LastName" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Mobile No</label>
+                    <input class="form-control" asp-for="MobileNo" />
+                    <span asp-validation-for="MobileNo" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6 d-flex align-items-center mt-4">
+                    <div class="form-check">
+                        <input class="form-check-input" asp-for="IsWhatsApp" />
+                        <label class="form-check-label" asp-for="IsWhatsApp">Is WhatsApp Available?</label>
+                    </div>
+                    <span asp-validation-for="IsWhatsApp" class="text-danger ms-2"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Email ID</label>
+                    <input class="form-control" asp-for="EmailID" />
+                    <span asp-validation-for="EmailID" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Address</label>
+                    <input class="form-control" asp-for="Address" />
+                    <span asp-validation-for="Address" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Commission (%)</label>
+                    <input class="form-control" asp-for="Comission" />
+                    <span asp-validation-for="Comission" class="text-danger"></span>
+                </div>
+
+                <div class="col-md-6">
+                    <label class="form-label fw-semibold">Diagnostic Center</label>
+                    <select class="form-select" asp-for="DiagnoCenterID" asp-items="@ViewBag.diagnocenter">
+                        <option value="">-- Select --</option>
+                    </select>
+                    <span asp-validation-for="DiagnoCenterID" class="text-danger"></span>
+                </div>
+
+                <div class="col-12 text-center mt-4">
+                    <button type="submit" class="btn btn-primary me-2 px-4">
+                        <i class="fas fa-check-circle me-1"></i> Update
+                    </button>
+                    <button type="reset" class="btn btn-secondary me-2 px-4">
+                        <i class="fas fa-rotate-left me-1"></i> Reset
+                    </button>
+                    <a asp-action="Index" class="btn btn-info px-4">
+                        <i class="fas fa-arrow-left me-1"></i> Back
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>

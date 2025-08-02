@@ -1,0 +1,71 @@
+﻿@model DiagnosticCenter
+<div class="col-lg-6">
+
+    <div class="card">
+        <div class="card-body">
+            <h5 class="card-title">Edit</h5>
+
+            <!-- Vertical Form -->
+            <form class="row g-3" asp-action="Edit" method="post">
+                <div asp-validation-summary="ModelOnly" class="text-danger">
+                </div>
+                <input type="hidden" asp-for="DiagnoCenterID" />
+                <div class="col-12">
+                    <label for="inputNanme4" class="form-label">CenterName</label>
+                    <input class="form-control" asp-for="CenterName" />
+                    <span asp-validation-for="CenterName"></span>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputNanme4" class="form-label">Address</label>
+                    <input class="form-control" asp-for="Address" />
+                    <span asp-validation-for="Address"></span>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputNanme4" class="form-label">EmailID</label>
+                    <input class="form-control" asp-for="EmailID" />
+                    <span asp-validation-for="EmailID"></span>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputNanme4" class="form-label">MobileNo</label>
+                    <input class="form-control" asp-for="MobileNo" />
+                    <span asp-validation-for="MobileNo"></span>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputNanme4" class="form-label">Contact Person</label>
+                    <input class="form-control" asp-for="ConatactPerson" />
+                    <span asp-validation-for="ConatactPerson"></span>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputNanme4" class="form-label">ContactNo </label>
+                    <input class="form-control" asp-for="ContactNo" />
+                    <span asp-validation-for="ContactNo"></span>
+                </div>
+
+                <div class="col-12">
+                    <label for="inputNanme4" class="form-label">DiagnosticComapny</label>
+                    <select class="form-control" asp-for="DiagnosticCompanyID" asp-items="@ViewBag.dignocompany">
+                        <option>Select</option>
+                    </select>
+                    <span asp-validation-for="DiagnosticCompanyID"></span>
+                </div>
+
+
+                <div class="text-center">
+                    <button type="submit" class="btn btn-primary"><i class="fa fa-edit me-1"></i>Update</button>
+                    <button type="reset" class="btn btn-secondary"> <i class="fa fa-rotate-left me-1"></i>Reset</button>
+                    <a asp-action="Index" class="btn btn-info">  <i class="fa fa-arrow-left me-1"></i> Back </a>
+                </div>
+            </form><!-- Vertical Form -->
+
+        </div>
+    </div>
+
+
+
+
+</div>

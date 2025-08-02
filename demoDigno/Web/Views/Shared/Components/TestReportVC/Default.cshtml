@@ -1,0 +1,15 @@
+﻿@model TestReportVCDto
+
+@if (Model != null)
+{
+    <div class="report-header">
+        <h2 class="text-uppercase text-primary">@Model.CompanyName</h2>
+        <h4 class="text-dark">@Model.CenterName</h4>
+        <p class="text-muted">@Model.Address</p>
+        <hr />
+    </div>
+}
+else
+{
+    <div class="text-center text-muted">No data available</div>
+}

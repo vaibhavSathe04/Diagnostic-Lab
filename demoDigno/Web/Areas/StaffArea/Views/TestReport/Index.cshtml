@@ -1,0 +1,118 @@
+﻿@model List<TestReportSearchDto>
+
+@{
+    ViewData["Title"] = "Test Report Search";
+    int sr = 1;
+}
+
+<!-- Font Awesome for icons -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet" />
+
+<style>
+    .report-search-section {
+        background: linear-gradient(135deg, #e3f2fd, #ffffff);
+        border-radius: 12px;
+        padding: 25px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        margin-bottom: 30px;
+    }
+
+    .search-header {
+        font-size: 1.6rem;
+        font-weight: 600;
+        color: #0d47a1;
+        border-bottom: 2px solid #1976d2;
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+    }
+
+    .form-control {
+        border-radius: 8px;
+    }
+
+    .btn-search {
+        width: 100%;
+        padding: 10px;
+        font-weight: 600;
+        border-radius: 8px;
+    }
+
+    .table thead {
+        background-color: #0d47a1;
+        color: white;
+    }
+
+    .table tbody tr:hover {
+        background-color: #e8f0fe;
+        transition: all 0.2s ease-in-out;
+    }
+
+    .print-btn {
+        background-color: #4caf50;
+        color: white;
+        font-weight: 600;
+        padding: 6px 12px;
+        border-radius: 6px;
+    }
+
+        .print-btn i {
+            margin-right: 5px;
+        }
+</style>
+
+<div class="report-search-section">
+    <div class="search-header"><i class="fas fa-search"></i> Test Report Search</div>
+
+    <form asp-action="Search" method="post" class="mb-4">
+        <div class="row">
+            <div class="col-md-4 mb-2">
+                <input type="text" name="name" class="form-control" placeholder="Enter Patient Name" />
+            </div>
+            <div class="col-md-4 mb-2">
+                <input type="text" name="mobile" class="form-control" placeholder="Enter Mobile No." />
+            </div>
+            <div class="col-md-4 mb-2">
+                <button type="submit" class="btn btn-primary btn-search"><i class="fas fa-search"></i> Search</button>
+            </div>
+        </div>
+    </form>
+
+    @if (!Model.Any())
+    {
+        <div class="alert alert-warning mt-3">
+            <i class="fas fa-exclamation-circle"></i> No matching reports found.
+        </div>
+    }
+    else
+    {
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Sr</th>
+                    <th>Patient</th>
+                    <th>Mobile</th>
+                    <th>Request Date</th>
+                    <th>Report Date</th>
+                    <th>Print</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model)
+                {
+                    <tr>
+                        <td>@(sr++)</td>
+                        <td>@item.PatientName</td>
+                        <td>@item.MobileNo</td>
+                        <td>@item.TestRequestDate.ToString("dd-MM-yyyy")</td>
+                        <td>@item.ReportDate.ToString("dd-MM-yyyy")</td>
+                        <td>
+                            <a asp-action="ViewReport" asp-route-reqid="@item.TestRequestID" asp-route-pid="@item.PatientID" class="print-btn">
+                                <i class="fas fa-print"></i> Print
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    }
+</div>

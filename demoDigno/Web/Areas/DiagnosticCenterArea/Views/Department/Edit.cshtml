@@ -1,0 +1,45 @@
+﻿@model Department
+<div class="col-lg-6 mx-auto mt-4">
+
+    <div class="card shadow rounded-4">
+        <div class="card-header bg-warning text-dark">
+            <h5 class="mb-0"><i class="fa fa-edit me-2"></i>Edit Department</h5>
+        </div>
+        <div class="card-body">
+
+            <form class="row g-3" asp-action="Edit" method="post" novalidate>
+                <div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+
+                <input type="hidden" asp-for="DepartmentID" />
+
+                <div class="col-12">
+                    <label asp-for="DepartmentName" class="form-label">Department Name</label>
+                    <input class="form-control" asp-for="DepartmentName" />
+                    <span asp-validation-for="DepartmentName" class="text-danger"></span>
+                </div>
+
+                <div class="col-12">
+                    <label asp-for="DiagnoCenterID" class="form-label">Diagnostic Center Name</label>
+                    <select class="form-select" asp-for="DiagnoCenterID" asp-items="@ViewBag.diagnocenter">
+                        <option value="">Select</option>
+                    </select>
+                    <span asp-validation-for="DiagnoCenterID" class="text-danger"></span>
+                </div>
+
+                <div class="col-12 text-center">
+                    <button type="submit" class="btn btn-warning me-2">
+                        <i class="fa fa-edit me-1"></i> Update
+                    </button>
+                    <button type="reset" class="btn btn-secondary me-2">
+                        <i class="fa fa-rotate-left me-1"></i> Reset
+                    </button>
+                    <a asp-action="Index" class="btn btn-info">
+                        <i class="fa fa-arrow-left me-1"></i> Back
+                    </a>
+                </div>
+            </form>
+
+        </div>
+    </div>
+
+</div>

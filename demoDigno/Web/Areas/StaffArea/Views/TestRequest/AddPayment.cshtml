@@ -1,0 +1,122 @@
+﻿@model TestRequestPaymentDto
+@{
+    ViewBag.Title = "Make Payment";
+    var PaymentModes = ViewBag.PaymentModes as SelectList;
+}
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet" />
+
+<div class="container mt-5">
+    <div class="card shadow-lg rounded-4 border-0">
+        <div class="card-header bg-primary text-white text-center py-3 rounded-top-4">
+            <h4><i class="fas fa-credit-card me-2"></i>Make Payment</h4>
+        </div>
+        <div class="card-body">
+
+            <form asp-action="MakePayment" method="post">
+                <input type="hidden" asp-for="TestRequestID" />
+                <input type="hidden" asp-for="DiagnoCenterID" />
+                <input type="hidden" asp-for="Amount" id="Amount" />
+                <input type="hidden" asp-for="DiscountAmt" id="DiscountAmt" />
+
+                <div class="mb-3">
+                    <label class="form-label fw-bold"><i class="fas fa-file-invoice-dollar me-1 text-success"></i>Bill Amount</label>
+                    <input asp-for="BillAmount" class="form-control border-primary" readonly />
+                </div>
+
+                <div class="form-check form-switch mb-3">
+                    <input asp-for="ApplyDiscount" class="form-check-input" id="applyDiscount" />
+                    <label class="form-check-label fw-semibold" for="applyDiscount">
+                        <i class="fas fa-tag me-1 text-warning"></i>Apply Discount
+                    </label>
+                </div>
+
+                <div id="discountSection" style="display:none;" class="bg-light p-3 rounded-3 border border-warning mb-4">
+                    <div class="form-check mb-3">
+                        <input asp-for="IsPercentile" class="form-check-input" id="isPercentile" />
+                        <label class="form-check-label" for="isPercentile">
+                            <i class="fas fa-percent me-1 text-info"></i>Is Percent (%)
+                        </label>
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Percentage / Flat Amount</label>
+                        <input asp-for="PercentageAmt" class="form-control" id="percentAmt" placeholder="Enter % or Amount" />
+                    </div>
+
+                    <div class="mb-3">
+                        <label class="form-label">Discount Amount</label>
+                        <input class="form-control bg-light border-secondary" id="discountAmtDisplay" readonly />
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label fw-semibold"><i class="fas fa-money-bill-wave me-1 text-success"></i>Final Amount to Pay</label>
+                    <input class="form-control border-success fw-bold" id="finalAmount" readonly />
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"><i class="fas fa-wallet me-1 text-primary"></i>Payment Mode</label>
+                    <select asp-for="PaymentModeID" asp-items="PaymentModes" class="form-select border-info"></select>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label"><i class="fas fa-comment-dots me-1 text-muted"></i>Payment Note</label>
+                    <input asp-for="PaymentNote" class="form-control" placeholder="e.g. Paid via GPay, Ref ID 123..." />
+                </div>
+
+
+                <div class="text-center mt-5">
+                    <button type="submit" class="btn btn-success btn-lg rounded-pill px-5 shadow-sm me-3">
+                        <i class="fas fa-save me-2"></i>Submit Payment
+                    </button>
+                    <a asp-action="Index" asp-controller="TestRequest" asp-area="StaffArea" class="btn btn-outline-secondary btn-lg rounded-pill px-5 shadow-sm">
+                        <i class="fas fa-arrow-left me-2"></i>Back
+                    </a>
+                </div>
+
+               
+            </form>
+        </div>
+    </div>
+</div>
+
+@section Scripts {
+    <script>
+        function recalculateDiscount() {
+            let billAmt = parseFloat(@Model.BillAmount);
+            let isPercent = $("#isPercentile").is(":checked");
+            let percentAmt = parseFloat($("#percentAmt").val()) || 0;
+            let discount = 0;
+
+            if ($("#applyDiscount").is(":checked")) {
+                if (isPercent) {
+                    discount = (billAmt * percentAmt) / 100;
+                } else {
+                    discount = percentAmt;
+                }
+            }
+
+            $("#discountAmtDisplay").val(discount.toFixed(2));
+            $("#Amount").val((billAmt - discount).toFixed(2));
+            $("#finalAmount").val((billAmt - discount).toFixed(2));
+            $("#DiscountAmt").val(discount.toFixed(2));
+        }
+
+        $("#applyDiscount, #isPercentile, #percentAmt").on("change keyup", function () {
+            if ($("#applyDiscount").is(":checked")) {
+                $("#discountSection").slideDown();
+            } else {
+                $("#discountSection").slideUp();
+                $("#DiscountAmt").val(0);
+                $("#Amount").val(@Model.BillAmount);
+                $("#finalAmount").val(@Model.BillAmount);
+            }
+            recalculateDiscount();
+        });
+
+        $(document).ready(function () {
+            recalculateDiscount();
+        });
+    </script>
+}
